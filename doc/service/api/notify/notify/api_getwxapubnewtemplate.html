@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://res.wx.qq.com/wxdoc/dist/assets/css/0.styles.9d4f6146.css">
   </head>
   <body>
-    <div id="app" data-server-rendered="true"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
+    <div id="app"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
   小程序
 </a></li><li><!----> <a href="/minigame/introduction/">
   小游戏
@@ -47,133 +47,133 @@
           指南
           </a> <!----></div> <!----></li><li style="display:;"><div><a href="/doc/service/api/" target="_self">
           服务端 API
-          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div data-v-4117e824><h1 id="获取已有模板列表" data-v-4117e824><a href="#获取已有模板列表" data-v-4117e824>#</a> 获取已有模板列表</h1> <p data-v-4117e824><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank" data-v-4117e824><i data-v-4117e824></i> <span data-v-4117e824>调试诊断</span></a></p> <blockquote data-v-4117e824><p data-v-4117e824>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank" data-v-4117e824>接口调用指南</a></p></blockquote> <p data-v-4117e824>接口英文名：getwxapubnewtemplate</p> <p data-v-4117e824>该接口用于获取当前帐号下的已有的模板列表。</p> <p data-v-4117e824><span id="apicalltype" data-v-4117e824></span></p> <h2 id="_1-调用方式" data-v-4117e824><a href="#_1-调用方式" data-v-4117e824>#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用" data-v-4117e824><a href="#HTTPS-调用" data-v-4117e824>#</a> HTTPS 调用</h3> <div data-v-4117e824><pre data-v-4117e824><code data-v-4117e824>GET https://api.weixin.qq.com/wxaapi/newtmpl/gettemplate?access_token<span data-v-4117e824>=</span>ACCESS_TOKEN
-</code></pre></div><h3 id="云调用" data-v-4117e824><a href="#云调用" data-v-4117e824>#</a> 云调用</h3> <ul data-v-4117e824><li data-v-4117e824><p data-v-4117e824>调用方法：subscribeMessage.getTemplateList</p></li> <li data-v-4117e824><p data-v-4117e824>出入参和 HTTPS 调用相同，调用方式可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html" target="_blank" rel="noopener noreferrer" data-v-4117e824>云调用<span data-v-4117e824 data-v-4117e824></span></a> 说明文档</p></li></ul> <h3 id="第三方调用" data-v-4117e824><a href="#第三方调用" data-v-4117e824>#</a> 第三方调用</h3> <ul data-v-4117e824><li data-v-4117e824><p data-v-4117e824>本接口支持第三方平台代商家调用。</p></li> <li data-v-4117e824><p data-v-4117e824>该接口所属的权限集 id 为：18、89</p></li> <li data-v-4117e824><p data-v-4117e824>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer" data-v-4117e824>authorizer_access_token<span data-v-4117e824 data-v-4117e824></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer" data-v-4117e824>第三方调用<span data-v-4117e824 data-v-4117e824></span></a> 说明文档。</p></li></ul> <p data-v-4117e824><span id="apirequest" data-v-4117e824></span></p> <h2 id="_2-请求参数" data-v-4117e824><a href="#_2-请求参数" data-v-4117e824>#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters" data-v-4117e824><a href="#查询参数-Query-String-parameters" data-v-4117e824>#</a> 查询参数 <code data-v-4117e824>Query String parameters</code></h3> <table data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>参数名</th><th data-v-4117e824>类型</th><th data-v-4117e824>必填</th><th data-v-4117e824>说明</th></tr> <tr data-v-4117e824><td data-v-4117e824>access_token</td><td data-v-4117e824>string</td><td data-v-4117e824>是</td><td data-v-4117e824>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank" data-v-4117e824>access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank" data-v-4117e824>authorizer_access_token</a></td></tr></table> <h3 id="请求体-Request-Payload" data-v-4117e824><a href="#请求体-Request-Payload" data-v-4117e824>#</a> 请求体 <code data-v-4117e824>Request Payload</code></h3> <p data-v-4117e824>无</p> <p data-v-4117e824><span id="apiresponse" data-v-4117e824></span></p> <h2 id="_3-返回参数" data-v-4117e824><a href="#_3-返回参数" data-v-4117e824>#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload" data-v-4117e824><a href="#返回体-Response-Payload" data-v-4117e824>#</a> 返回体 <code data-v-4117e824>Response Payload</code></h3> <table data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>参数名</th><th data-v-4117e824>类型</th><th data-v-4117e824>说明</th></tr> <tr data-v-4117e824><td data-v-4117e824>errcode</td><td data-v-4117e824>number</td><td data-v-4117e824>错误码</td></tr> <tr data-v-4117e824><td data-v-4117e824>errmsg</td><td data-v-4117e824>string</td><td data-v-4117e824>错误信息</td></tr> <tr data-v-4117e824><td data-v-4117e824>data</td><td data-v-4117e824><a href="#Res__data<Array>" data-v-4117e824>objarray</a></td><td data-v-4117e824>模板列表</td></tr></table> <p data-v-4117e824><span id="Res__data<Array>" data-v-4117e824></span></p> <h3 id="Res-data-Array-Object-Payload" data-v-4117e824><a href="#Res-data-Array-Object-Payload" data-v-4117e824>#</a> Res.data(Array) <code data-v-4117e824>Object Payload</code></h3> <p data-v-4117e824>模板列表</p> <table data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>参数名</th><th data-v-4117e824>类型</th><th data-v-4117e824>说明</th></tr> <tr data-v-4117e824><td data-v-4117e824>priTmplId</td><td data-v-4117e824>string</td><td data-v-4117e824>添加至帐号下的模板 id，发送小程序订阅消息时所需</td></tr> <tr data-v-4117e824><td data-v-4117e824>title</td><td data-v-4117e824>string</td><td data-v-4117e824>模版标题</td></tr> <tr data-v-4117e824><td data-v-4117e824>content</td><td data-v-4117e824>string</td><td data-v-4117e824>模版内容</td></tr> <tr data-v-4117e824><td data-v-4117e824>example</td><td data-v-4117e824>string</td><td data-v-4117e824>模板内容示例</td></tr> <tr data-v-4117e824><td data-v-4117e824>type</td><td data-v-4117e824>number</td><td data-v-4117e824>模版类型，2 为一次性订阅，3 为长期订阅</td></tr> <tr data-v-4117e824><td data-v-4117e824>keywordEnumValueList</td><td data-v-4117e824><a href="#Res__data<Array>__keywordEnumValueList<Array>" data-v-4117e824>objarray</a></td><td data-v-4117e824>枚举参数值范围</td></tr></table> <p data-v-4117e824><span id="Res__data<Array>__keywordEnumValueList<Array>" data-v-4117e824></span></p> <h3 id="Res-data-Array-keywordEnumValueList-Object-Payload" data-v-4117e824><a href="#Res-data-Array-keywordEnumValueList-Object-Payload" data-v-4117e824>#</a> Res.data(Array).keywordEnumValueList<Array data-v-4117e824><code data-v-4117e824>Object Payload</code></Array></h3> <p data-v-4117e824>枚举参数值范围</p> <table data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>参数名</th><th data-v-4117e824>类型</th><th data-v-4117e824>说明</th></tr> <tr data-v-4117e824><td data-v-4117e824>keywordCode</td><td data-v-4117e824>string</td><td data-v-4117e824>枚举参数的 key</td></tr> <tr data-v-4117e824><td data-v-4117e824>enumValueList</td><td data-v-4117e824>array</td><td data-v-4117e824>枚举参数值范围列表</td></tr></table> <p data-v-4117e824><span id="apinotes" data-v-4117e824></span></p> <h2 id="_4-注意事项" data-v-4117e824><a href="#_4-注意事项" data-v-4117e824>#</a> 4. 注意事项</h2> <p data-v-4117e824>本接口无特殊注意事项</p> <p data-v-4117e824><span id="apiexample" data-v-4117e824></span></p> <h2 id="_5-代码示例" data-v-4117e824><a href="#_5-代码示例" data-v-4117e824>#</a> 5. 代码示例</h2> <h3 id="_5-1-HTTPS请求示例" data-v-4117e824><a href="#_5-1-HTTPS请求示例" data-v-4117e824>#</a> 5.1 HTTPS请求示例</h3> <p data-v-4117e824>请求示例</p> <div data-v-4117e824><pre data-v-4117e824><code data-v-4117e824>GET https<span data-v-4117e824>:</span><span data-v-4117e824>//api.weixin.qq.com/wxaapi/newtmpl/gettemplate?access_token=ACCESS_TOKEN</span>
-</code></pre></div><p data-v-4117e824>返回示例</p> <div data-v-4117e824><pre data-v-4117e824><code data-v-4117e824><span data-v-4117e824>{</span>
-  <span data-v-4117e824>&quot;errcode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>0</span><span data-v-4117e824>,</span>
-  <span data-v-4117e824>&quot;errmsg&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;ok&quot;</span><span data-v-4117e824>,</span>
-  <span data-v-4117e824>&quot;data&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-    <span data-v-4117e824>{</span>
-      <span data-v-4117e824>&quot;priTmplId&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;9Aw5ZV1j9xdWTFEkqCpZ7mIBbSC34khK55OtzUPl0rU&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;title&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;报名结果通知&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;content&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;会议时间:{{date2.DATA}}\n会议地点:{{thing1.DATA}}\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;example&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;会议时间:2016年8月8日\n会议地点:TIT会议室\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;type&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>2</span>
-    <span data-v-4117e824>}</span><span data-v-4117e824>,</span>
-    <span data-v-4117e824>{</span>
-      <span data-v-4117e824>&quot;priTmplId&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;cy_DfOZL7lypxHh3ja3DyAUbn1GYQRGwezuy5LBTFME&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;title&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;洗衣机故障提醒&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;content&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;完成时间:{{time1.DATA}}\n所在位置:{{enum_string2.DATA}}\n提示说明:{{enum_string3.DATA}}\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;example&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;完成时间:2021年10月21日 12:00:00\n所在位置:客厅\n提示说明:设备发生故障，导致工作异常，请及时查看\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;keywordEnumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-        <span data-v-4117e824>{</span>
-          <span data-v-4117e824>&quot;enumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-            <span data-v-4117e824>&quot;客厅&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;餐厅&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;厨房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;卧室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;主卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;次卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;客卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;父母房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;儿童房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;男孩房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;女孩房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;主卧卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;公共卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;衣帽间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;书房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;游戏室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;阳台&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;地下室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;储物间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;车库&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;保姆房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;其他房间&quot;</span>
-          <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-          <span data-v-4117e824>&quot;keywordCode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;enum_string2.DATA&quot;</span>
-        <span data-v-4117e824>}</span><span data-v-4117e824>,</span>
-        <span data-v-4117e824>{</span>
-          <span data-v-4117e824>&quot;enumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-            <span data-v-4117e824>&quot;设备发生故障，导致工作异常，请及时查看&quot;</span>
-          <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-          <span data-v-4117e824>&quot;keywordCode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;enum_string3.DATA&quot;</span>
-        <span data-v-4117e824>}</span>
-      <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;type&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>3</span>
-    <span data-v-4117e824>}</span>
-  <span data-v-4117e824>]</span>
-<span data-v-4117e824>}</span>
-</code></pre></div><h3 id="_5-2-云函数调用示例" data-v-4117e824><a href="#_5-2-云函数调用示例" data-v-4117e824>#</a> 5.2 云函数调用示例</h3> <p data-v-4117e824>请求示例</p> <div data-v-4117e824><pre data-v-4117e824><code data-v-4117e824><span data-v-4117e824>const</span> cloud <span data-v-4117e824>=</span> <span data-v-4117e824>require</span><span data-v-4117e824>(</span><span data-v-4117e824>'wx-server-sdk'</span><span data-v-4117e824>)</span>
-cloud<span data-v-4117e824>.</span><span data-v-4117e824>init</span><span data-v-4117e824>(</span><span data-v-4117e824>{</span>
-  <span data-v-4117e824>env</span><span data-v-4117e824>:</span> cloud<span data-v-4117e824>.</span><span data-v-4117e824>DYNAMIC_CURRENT_ENV</span><span data-v-4117e824>,</span>
-<span data-v-4117e824>}</span><span data-v-4117e824>)</span>
-exports<span data-v-4117e824>.</span><span data-v-4117e824>main</span> <span data-v-4117e824>=</span> <span data-v-4117e824>async</span> <span data-v-4117e824>(</span><span data-v-4117e824>event<span data-v-4117e824>,</span> context</span><span data-v-4117e824>)</span> <span data-v-4117e824>=&gt;</span> <span data-v-4117e824>{</span>
-  <span data-v-4117e824>try</span> <span data-v-4117e824>{</span>
-    <span data-v-4117e824>const</span> result <span data-v-4117e824>=</span> <span data-v-4117e824>await</span> cloud<span data-v-4117e824>.</span>openapi<span data-v-4117e824>.</span>subscribeMessage<span data-v-4117e824>.</span><span data-v-4117e824>getTemplateList</span><span data-v-4117e824>(</span><span data-v-4117e824>{</span><span data-v-4117e824>}</span><span data-v-4117e824>)</span>
-    <span data-v-4117e824>return</span> result
-  <span data-v-4117e824>}</span> <span data-v-4117e824>catch</span> <span data-v-4117e824>(</span>err<span data-v-4117e824>)</span> <span data-v-4117e824>{</span>
-    <span data-v-4117e824>return</span> err
-  <span data-v-4117e824>}</span>
-<span data-v-4117e824>}</span>
-</code></pre></div><p data-v-4117e824>返回示例</p> <div data-v-4117e824><pre data-v-4117e824><code data-v-4117e824><span data-v-4117e824>{</span>
-  <span data-v-4117e824>&quot;errCode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>0</span><span data-v-4117e824>,</span>
-  <span data-v-4117e824>&quot;errMsg&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;openapi.subscribeMessage.getTemplateList:ok&quot;</span><span data-v-4117e824>,</span>
-  <span data-v-4117e824>&quot;data&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-    <span data-v-4117e824>{</span>
-      <span data-v-4117e824>&quot;priTmplId&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;9Aw5ZV1j9xdWTFEkqCpZ7mIBbSC34khK55OtzUPl0rU&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;title&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;报名结果通知&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;content&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;会议时间:{{date2.DATA}}\n会议地点:{{thing1.DATA}}\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;example&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;会议时间:2016年8月8日\n会议地点:TIT会议室\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;type&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>2</span>
-    <span data-v-4117e824>}</span><span data-v-4117e824>,</span>
-    <span data-v-4117e824>{</span>
-      <span data-v-4117e824>&quot;priTmplId&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;cy_DfOZL7lypxHh3ja3DyAUbn1GYQRGwezuy5LBTFME&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;title&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;洗衣机故障提醒&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;content&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;完成时间:{{time1.DATA}}\n所在位置:{{enum_string2.DATA}}\n提示说明:{{enum_string3.DATA}}\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;example&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;完成时间:2021年10月21日 12:00:00\n所在位置:客厅\n提示说明:设备发生故障，导致工作异常，请及时查看\n&quot;</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;keywordEnumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-        <span data-v-4117e824>{</span>
-          <span data-v-4117e824>&quot;enumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-            <span data-v-4117e824>&quot;客厅&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;餐厅&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;厨房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;卧室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;主卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;次卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;客卧&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;父母房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;儿童房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;男孩房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;女孩房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;主卧卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;公共卫生间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;衣帽间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;书房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;游戏室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;阳台&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;地下室&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;储物间&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;车库&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;保姆房&quot;</span><span data-v-4117e824>,</span>
-            <span data-v-4117e824>&quot;其他房间&quot;</span>
-          <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-          <span data-v-4117e824>&quot;keywordCode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;enum_string2.DATA&quot;</span>
-        <span data-v-4117e824>}</span><span data-v-4117e824>,</span>
-        <span data-v-4117e824>{</span>
-          <span data-v-4117e824>&quot;enumValueList&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>[</span>
-            <span data-v-4117e824>&quot;设备发生故障，导致工作异常，请及时查看&quot;</span>
-          <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-          <span data-v-4117e824>&quot;keywordCode&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>&quot;enum_string3.DATA&quot;</span>
-        <span data-v-4117e824>}</span>
-      <span data-v-4117e824>]</span><span data-v-4117e824>,</span>
-      <span data-v-4117e824>&quot;type&quot;</span><span data-v-4117e824>:</span> <span data-v-4117e824>3</span>
-    <span data-v-4117e824>}</span>
-  <span data-v-4117e824>]</span>
-<span data-v-4117e824>}</span>
-</code></pre></div><p data-v-4117e824><span id="apierrcode" data-v-4117e824></span></p> <h2 id="_6-错误码" data-v-4117e824><a href="#_6-错误码" data-v-4117e824>#</a> 6. 错误码</h2> <p data-v-4117e824>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer" data-v-4117e824>通用错误码<span data-v-4117e824 data-v-4117e824></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer" data-v-4117e824>API 诊断工具<span data-v-4117e824 data-v-4117e824></span></a> 辅助定位和分析问题。</p> <table data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>错误码</th><th data-v-4117e824>错误描述</th><th data-v-4117e824>解决方案</th></tr> <tr data-v-4117e824><td data-v-4117e824>-1</td><td data-v-4117e824>system error</td><td data-v-4117e824>系统繁忙，此时请开发者稍候再试</td></tr> <tr data-v-4117e824><td data-v-4117e824>404</td><td data-v-4117e824>404 not found</td><td data-v-4117e824>请检查调用方法是否有误[get|post]</td></tr> <tr data-v-4117e824><td data-v-4117e824>40001</td><td data-v-4117e824>invalid credential  access_token isinvalid or not latest</td><td data-v-4117e824>获取 access_token 时 AppSecret 错误，或者 access_token 无效。请开发者认真比对 AppSecret 的正确性，或查看是否正在为恰当的公众号调用接口</td></tr> <tr data-v-4117e824><td data-v-4117e824>200100</td><td data-v-4117e824>账号类型不合法</td><td data-v-4117e824>请使用小程序账号调用</td></tr></table> <p data-v-4117e824><span id="apiauthtips" data-v-4117e824></span></p> <h2 id="_7-适用范围" data-v-4117e824><a href="#_7-适用范围" data-v-4117e824>#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;" data-v-4117e824>本接口在不同账号类型下的可调用情况：</div> <div data-v-4117e824><table data-v-4117e824><thead data-v-4117e824><tr data-v-4117e824><th data-v-4117e824>小程序</th><th data-v-4117e824>公众号</th><th data-v-4117e824>服务号</th><th data-v-4117e824>小游戏</th></tr></thead> <tbody data-v-4117e824><tr data-v-4117e824><td data-v-4117e824>✔</td> <td data-v-4117e824>仅认证</td> <td data-v-4117e824>仅认证</td> <td data-v-4117e824>✔</td></tr></tbody></table></div> <div data-v-4117e824><ul style="list-style-type: disc; padding-left: 20px;" data-v-4117e824><li data-v-4117e824>✔：该账号可调用此接口</li><li data-v-4117e824>仅认证：表示仅允许企业主体已认证账号调用，未认证或不支持认证的账号无法调用</li><li data-v-4117e824>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
+          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div><h1 id="获取已有模板列表"><a href="#获取已有模板列表">#</a> 获取已有模板列表</h1> <p><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank"><i></i> <span>调试诊断</span></a></p> <blockquote><p>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank">接口调用指南</a></p></blockquote> <p>接口英文名：getwxapubnewtemplate</p> <p>该接口用于获取当前帐号下的已有的模板列表。</p> <p><span id="apicalltype"></span></p> <h2 id="_1-调用方式"><a href="#_1-调用方式">#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用"><a href="#HTTPS-调用">#</a> HTTPS 调用</h3> <div><pre><code>GET https://api.weixin.qq.com/wxaapi/newtmpl/gettemplate?access_token<span>=</span>ACCESS_TOKEN
+</code></pre></div><h3 id="云调用"><a href="#云调用">#</a> 云调用</h3> <ul><li><p>调用方法：subscribeMessage.getTemplateList</p></li> <li><p>出入参和 HTTPS 调用相同，调用方式可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html" target="_blank" rel="noopener noreferrer">云调用<span></span></a> 说明文档</p></li></ul> <h3 id="第三方调用"><a href="#第三方调用">#</a> 第三方调用</h3> <ul><li><p>本接口支持第三方平台代商家调用。</p></li> <li><p>该接口所属的权限集 id 为：18、89</p></li> <li><p>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer">authorizer_access_token<span></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer">第三方调用<span></span></a> 说明文档。</p></li></ul> <p><span id="apirequest"></span></p> <h2 id="_2-请求参数"><a href="#_2-请求参数">#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters"><a href="#查询参数-Query-String-parameters">#</a> 查询参数 <code>Query String parameters</code></h3> <table><tr><th>参数名</th><th>类型</th><th>必填</th><th>说明</th></tr> <tr><td>access_token</td><td>string</td><td>是</td><td>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank">access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank">authorizer_access_token</a></td></tr></table> <h3 id="请求体-Request-Payload"><a href="#请求体-Request-Payload">#</a> 请求体 <code>Request Payload</code></h3> <p>无</p> <p><span id="apiresponse"></span></p> <h2 id="_3-返回参数"><a href="#_3-返回参数">#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload"><a href="#返回体-Response-Payload">#</a> 返回体 <code>Response Payload</code></h3> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>errcode</td><td>number</td><td>错误码</td></tr> <tr><td>errmsg</td><td>string</td><td>错误信息</td></tr> <tr><td>data</td><td><a href="#Res__data<Array>">objarray</a></td><td>模板列表</td></tr></table> <p><span id="Res__data<Array>"></span></p> <h3 id="Res-data-Array-Object-Payload"><a href="#Res-data-Array-Object-Payload">#</a> Res.data(Array) <code>Object Payload</code></h3> <p>模板列表</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>priTmplId</td><td>string</td><td>添加至帐号下的模板 id，发送小程序订阅消息时所需</td></tr> <tr><td>title</td><td>string</td><td>模版标题</td></tr> <tr><td>content</td><td>string</td><td>模版内容</td></tr> <tr><td>example</td><td>string</td><td>模板内容示例</td></tr> <tr><td>type</td><td>number</td><td>模版类型，2 为一次性订阅，3 为长期订阅</td></tr> <tr><td>keywordEnumValueList</td><td><a href="#Res__data<Array>__keywordEnumValueList<Array>">objarray</a></td><td>枚举参数值范围</td></tr></table> <p><span id="Res__data<Array>__keywordEnumValueList<Array>"></span></p> <h3 id="Res-data-Array-keywordEnumValueList-Object-Payload"><a href="#Res-data-Array-keywordEnumValueList-Object-Payload">#</a> Res.data(Array).keywordEnumValueList<Array><code>Object Payload</code></Array></h3> <p>枚举参数值范围</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>keywordCode</td><td>string</td><td>枚举参数的 key</td></tr> <tr><td>enumValueList</td><td>array</td><td>枚举参数值范围列表</td></tr></table> <p><span id="apinotes"></span></p> <h2 id="_4-注意事项"><a href="#_4-注意事项">#</a> 4. 注意事项</h2> <p>本接口无特殊注意事项</p> <p><span id="apiexample"></span></p> <h2 id="_5-代码示例"><a href="#_5-代码示例">#</a> 5. 代码示例</h2> <h3 id="_5-1-HTTPS请求示例"><a href="#_5-1-HTTPS请求示例">#</a> 5.1 HTTPS请求示例</h3> <p>请求示例</p> <div><pre><code>GET https<span>:</span><span>//api.weixin.qq.com/wxaapi/newtmpl/gettemplate?access_token=ACCESS_TOKEN</span>
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span>
+  <span>&quot;errcode&quot;</span><span>:</span> <span>0</span><span>,</span>
+  <span>&quot;errmsg&quot;</span><span>:</span> <span>&quot;ok&quot;</span><span>,</span>
+  <span>&quot;data&quot;</span><span>:</span> <span>[</span>
+    <span>{</span>
+      <span>&quot;priTmplId&quot;</span><span>:</span> <span>&quot;9Aw5ZV1j9xdWTFEkqCpZ7mIBbSC34khK55OtzUPl0rU&quot;</span><span>,</span>
+      <span>&quot;title&quot;</span><span>:</span> <span>&quot;报名结果通知&quot;</span><span>,</span>
+      <span>&quot;content&quot;</span><span>:</span> <span>&quot;会议时间:{{date2.DATA}}\n会议地点:{{thing1.DATA}}\n&quot;</span><span>,</span>
+      <span>&quot;example&quot;</span><span>:</span> <span>&quot;会议时间:2016年8月8日\n会议地点:TIT会议室\n&quot;</span><span>,</span>
+      <span>&quot;type&quot;</span><span>:</span> <span>2</span>
+    <span>}</span><span>,</span>
+    <span>{</span>
+      <span>&quot;priTmplId&quot;</span><span>:</span> <span>&quot;cy_DfOZL7lypxHh3ja3DyAUbn1GYQRGwezuy5LBTFME&quot;</span><span>,</span>
+      <span>&quot;title&quot;</span><span>:</span> <span>&quot;洗衣机故障提醒&quot;</span><span>,</span>
+      <span>&quot;content&quot;</span><span>:</span> <span>&quot;完成时间:{{time1.DATA}}\n所在位置:{{enum_string2.DATA}}\n提示说明:{{enum_string3.DATA}}\n&quot;</span><span>,</span>
+      <span>&quot;example&quot;</span><span>:</span> <span>&quot;完成时间:2021年10月21日 12:00:00\n所在位置:客厅\n提示说明:设备发生故障，导致工作异常，请及时查看\n&quot;</span><span>,</span>
+      <span>&quot;keywordEnumValueList&quot;</span><span>:</span> <span>[</span>
+        <span>{</span>
+          <span>&quot;enumValueList&quot;</span><span>:</span> <span>[</span>
+            <span>&quot;客厅&quot;</span><span>,</span>
+            <span>&quot;餐厅&quot;</span><span>,</span>
+            <span>&quot;厨房&quot;</span><span>,</span>
+            <span>&quot;卧室&quot;</span><span>,</span>
+            <span>&quot;主卧&quot;</span><span>,</span>
+            <span>&quot;次卧&quot;</span><span>,</span>
+            <span>&quot;客卧&quot;</span><span>,</span>
+            <span>&quot;父母房&quot;</span><span>,</span>
+            <span>&quot;儿童房&quot;</span><span>,</span>
+            <span>&quot;男孩房&quot;</span><span>,</span>
+            <span>&quot;女孩房&quot;</span><span>,</span>
+            <span>&quot;卫生间&quot;</span><span>,</span>
+            <span>&quot;主卧卫生间&quot;</span><span>,</span>
+            <span>&quot;公共卫生间&quot;</span><span>,</span>
+            <span>&quot;衣帽间&quot;</span><span>,</span>
+            <span>&quot;书房&quot;</span><span>,</span>
+            <span>&quot;游戏室&quot;</span><span>,</span>
+            <span>&quot;阳台&quot;</span><span>,</span>
+            <span>&quot;地下室&quot;</span><span>,</span>
+            <span>&quot;储物间&quot;</span><span>,</span>
+            <span>&quot;车库&quot;</span><span>,</span>
+            <span>&quot;保姆房&quot;</span><span>,</span>
+            <span>&quot;其他房间&quot;</span>
+          <span>]</span><span>,</span>
+          <span>&quot;keywordCode&quot;</span><span>:</span> <span>&quot;enum_string2.DATA&quot;</span>
+        <span>}</span><span>,</span>
+        <span>{</span>
+          <span>&quot;enumValueList&quot;</span><span>:</span> <span>[</span>
+            <span>&quot;设备发生故障，导致工作异常，请及时查看&quot;</span>
+          <span>]</span><span>,</span>
+          <span>&quot;keywordCode&quot;</span><span>:</span> <span>&quot;enum_string3.DATA&quot;</span>
+        <span>}</span>
+      <span>]</span><span>,</span>
+      <span>&quot;type&quot;</span><span>:</span> <span>3</span>
+    <span>}</span>
+  <span>]</span>
+<span>}</span>
+</code></pre></div><h3 id="_5-2-云函数调用示例"><a href="#_5-2-云函数调用示例">#</a> 5.2 云函数调用示例</h3> <p>请求示例</p> <div><pre><code><span>const</span> cloud <span>=</span> <span>require</span><span>(</span><span>'wx-server-sdk'</span><span>)</span>
+cloud<span>.</span><span>init</span><span>(</span><span>{</span>
+  <span>env</span><span>:</span> cloud<span>.</span><span>DYNAMIC_CURRENT_ENV</span><span>,</span>
+<span>}</span><span>)</span>
+exports<span>.</span><span>main</span> <span>=</span> <span>async</span> <span>(</span><span>event<span>,</span> context</span><span>)</span> <span>=&gt;</span> <span>{</span>
+  <span>try</span> <span>{</span>
+    <span>const</span> result <span>=</span> <span>await</span> cloud<span>.</span>openapi<span>.</span>subscribeMessage<span>.</span><span>getTemplateList</span><span>(</span><span>{</span><span>}</span><span>)</span>
+    <span>return</span> result
+  <span>}</span> <span>catch</span> <span>(</span>err<span>)</span> <span>{</span>
+    <span>return</span> err
+  <span>}</span>
+<span>}</span>
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span>
+  <span>&quot;errCode&quot;</span><span>:</span> <span>0</span><span>,</span>
+  <span>&quot;errMsg&quot;</span><span>:</span> <span>&quot;openapi.subscribeMessage.getTemplateList:ok&quot;</span><span>,</span>
+  <span>&quot;data&quot;</span><span>:</span> <span>[</span>
+    <span>{</span>
+      <span>&quot;priTmplId&quot;</span><span>:</span> <span>&quot;9Aw5ZV1j9xdWTFEkqCpZ7mIBbSC34khK55OtzUPl0rU&quot;</span><span>,</span>
+      <span>&quot;title&quot;</span><span>:</span> <span>&quot;报名结果通知&quot;</span><span>,</span>
+      <span>&quot;content&quot;</span><span>:</span> <span>&quot;会议时间:{{date2.DATA}}\n会议地点:{{thing1.DATA}}\n&quot;</span><span>,</span>
+      <span>&quot;example&quot;</span><span>:</span> <span>&quot;会议时间:2016年8月8日\n会议地点:TIT会议室\n&quot;</span><span>,</span>
+      <span>&quot;type&quot;</span><span>:</span> <span>2</span>
+    <span>}</span><span>,</span>
+    <span>{</span>
+      <span>&quot;priTmplId&quot;</span><span>:</span> <span>&quot;cy_DfOZL7lypxHh3ja3DyAUbn1GYQRGwezuy5LBTFME&quot;</span><span>,</span>
+      <span>&quot;title&quot;</span><span>:</span> <span>&quot;洗衣机故障提醒&quot;</span><span>,</span>
+      <span>&quot;content&quot;</span><span>:</span> <span>&quot;完成时间:{{time1.DATA}}\n所在位置:{{enum_string2.DATA}}\n提示说明:{{enum_string3.DATA}}\n&quot;</span><span>,</span>
+      <span>&quot;example&quot;</span><span>:</span> <span>&quot;完成时间:2021年10月21日 12:00:00\n所在位置:客厅\n提示说明:设备发生故障，导致工作异常，请及时查看\n&quot;</span><span>,</span>
+      <span>&quot;keywordEnumValueList&quot;</span><span>:</span> <span>[</span>
+        <span>{</span>
+          <span>&quot;enumValueList&quot;</span><span>:</span> <span>[</span>
+            <span>&quot;客厅&quot;</span><span>,</span>
+            <span>&quot;餐厅&quot;</span><span>,</span>
+            <span>&quot;厨房&quot;</span><span>,</span>
+            <span>&quot;卧室&quot;</span><span>,</span>
+            <span>&quot;主卧&quot;</span><span>,</span>
+            <span>&quot;次卧&quot;</span><span>,</span>
+            <span>&quot;客卧&quot;</span><span>,</span>
+            <span>&quot;父母房&quot;</span><span>,</span>
+            <span>&quot;儿童房&quot;</span><span>,</span>
+            <span>&quot;男孩房&quot;</span><span>,</span>
+            <span>&quot;女孩房&quot;</span><span>,</span>
+            <span>&quot;卫生间&quot;</span><span>,</span>
+            <span>&quot;主卧卫生间&quot;</span><span>,</span>
+            <span>&quot;公共卫生间&quot;</span><span>,</span>
+            <span>&quot;衣帽间&quot;</span><span>,</span>
+            <span>&quot;书房&quot;</span><span>,</span>
+            <span>&quot;游戏室&quot;</span><span>,</span>
+            <span>&quot;阳台&quot;</span><span>,</span>
+            <span>&quot;地下室&quot;</span><span>,</span>
+            <span>&quot;储物间&quot;</span><span>,</span>
+            <span>&quot;车库&quot;</span><span>,</span>
+            <span>&quot;保姆房&quot;</span><span>,</span>
+            <span>&quot;其他房间&quot;</span>
+          <span>]</span><span>,</span>
+          <span>&quot;keywordCode&quot;</span><span>:</span> <span>&quot;enum_string2.DATA&quot;</span>
+        <span>}</span><span>,</span>
+        <span>{</span>
+          <span>&quot;enumValueList&quot;</span><span>:</span> <span>[</span>
+            <span>&quot;设备发生故障，导致工作异常，请及时查看&quot;</span>
+          <span>]</span><span>,</span>
+          <span>&quot;keywordCode&quot;</span><span>:</span> <span>&quot;enum_string3.DATA&quot;</span>
+        <span>}</span>
+      <span>]</span><span>,</span>
+      <span>&quot;type&quot;</span><span>:</span> <span>3</span>
+    <span>}</span>
+  <span>]</span>
+<span>}</span>
+</code></pre></div><p><span id="apierrcode"></span></p> <h2 id="_6-错误码"><a href="#_6-错误码">#</a> 6. 错误码</h2> <p>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer">通用错误码<span></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer">API 诊断工具<span></span></a> 辅助定位和分析问题。</p> <table><tr><th>错误码</th><th>错误描述</th><th>解决方案</th></tr> <tr><td>-1</td><td>system error</td><td>系统繁忙，此时请开发者稍候再试</td></tr> <tr><td>404</td><td>404 not found</td><td>请检查调用方法是否有误[get|post]</td></tr> <tr><td>40001</td><td>invalid credential  access_token isinvalid or not latest</td><td>获取 access_token 时 AppSecret 错误，或者 access_token 无效。请开发者认真比对 AppSecret 的正确性，或查看是否正在为恰当的公众号调用接口</td></tr> <tr><td>200100</td><td>账号类型不合法</td><td>请使用小程序账号调用</td></tr></table> <p><span id="apiauthtips"></span></p> <h2 id="_7-适用范围"><a href="#_7-适用范围">#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;">本接口在不同账号类型下的可调用情况：</div> <div><table><thead><tr><th>小程序</th><th>公众号</th><th>服务号</th><th>小游戏</th></tr></thead> <tbody><tr><td>✔</td> <td>仅认证</td> <td>仅认证</td> <td>✔</td></tr></tbody></table></div> <div><ul style="list-style-type: disc; padding-left: 20px;"><li>✔：该账号可调用此接口</li><li>仅认证：表示仅允许企业主体已认证账号调用，未认证或不支持认证的账号无法调用</li><li>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
     
   </body>
 </html>

@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://res.wx.qq.com/wxdoc/dist/assets/css/0.styles.9d4f6146.css">
   </head>
   <body>
-    <div id="app" data-server-rendered="true"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
+    <div id="app"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
   小程序
 </a></li><li><!----> <a href="/minigame/introduction/">
   小游戏
@@ -47,155 +47,155 @@
           指南
           </a> <!----></div> <!----></li><li style="display:;"><div><a href="/doc/service/api/" target="_self">
           服务端 API
-          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div data-v-05acf1e8><h1 id="获取自动回复规则" data-v-05acf1e8><a href="#获取自动回复规则" data-v-05acf1e8>#</a> 获取自动回复规则</h1> <p data-v-05acf1e8><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank" data-v-05acf1e8><i data-v-05acf1e8></i> <span data-v-05acf1e8>调试诊断</span></a></p> <blockquote data-v-05acf1e8><p data-v-05acf1e8>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank" data-v-05acf1e8>接口调用指南</a></p></blockquote> <p data-v-05acf1e8>接口英文名：getCurrentAutoreplyInfo</p> <p data-v-05acf1e8>获取公众号当前使用的自动回复规则，包括关注后自动回复、消息自动回复、关键词自动回复</p> <ol data-v-05acf1e8><li data-v-05acf1e8>第三方平台开发者可以通过本接口，在旗下公众号将业务授权给你后，立即通过本接口检测公众号的自动回复配置。</li> <li data-v-05acf1e8>本接口仅能获取公众号在公众平台官网的自动回复功能中设置的自动回复规则，若公众号自行开发实现自动回复，或通过第三方平台开发者来实现，则无法获取。</li> <li data-v-05acf1e8>认证/未认证的服务号/订阅号，以及接口测试号，均拥有该接口权限。</li> <li data-v-05acf1e8>从第三方平台的公众号登录授权机制上来说，该接口从属于消息与菜单权限集。</li> <li data-v-05acf1e8>本接口中返回的图片/语音/视频为临时素材（临时素材每次获取都不同，3天内有效，通过素材管理-获取临时素材接口来获取这些素材），本接口返回的图文消息为永久素材素材（通过素材管理-获取永久素材接口来获取这些素材）。</li></ol> <p data-v-05acf1e8><span id="apicalltype" data-v-05acf1e8></span></p> <h2 id="_1-调用方式" data-v-05acf1e8><a href="#_1-调用方式" data-v-05acf1e8>#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用" data-v-05acf1e8><a href="#HTTPS-调用" data-v-05acf1e8>#</a> HTTPS 调用</h3> <div data-v-05acf1e8><pre data-v-05acf1e8><code data-v-05acf1e8>GET https://api.weixin.qq.com/cgi-bin/get_current_autoreply_info?access_token<span data-v-05acf1e8>=</span>ACCESS_TOKEN
-</code></pre></div><h3 id="云调用" data-v-05acf1e8><a href="#云调用" data-v-05acf1e8>#</a> 云调用</h3> <ul data-v-05acf1e8><li data-v-05acf1e8>本接口不支持云调用</li></ul> <h3 id="第三方调用" data-v-05acf1e8><a href="#第三方调用" data-v-05acf1e8>#</a> 第三方调用</h3> <ul data-v-05acf1e8><li data-v-05acf1e8><p data-v-05acf1e8>本接口支持第三方平台代商家调用。</p></li> <li data-v-05acf1e8><p data-v-05acf1e8>该接口所属的权限集 id 为：1、3、15</p></li> <li data-v-05acf1e8><p data-v-05acf1e8>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer" data-v-05acf1e8>authorizer_access_token<span data-v-05acf1e8 data-v-05acf1e8></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer" data-v-05acf1e8>第三方调用<span data-v-05acf1e8 data-v-05acf1e8></span></a> 说明文档。</p></li></ul> <p data-v-05acf1e8><span id="apirequest" data-v-05acf1e8></span></p> <h2 id="_2-请求参数" data-v-05acf1e8><a href="#_2-请求参数" data-v-05acf1e8>#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters" data-v-05acf1e8><a href="#查询参数-Query-String-parameters" data-v-05acf1e8>#</a> 查询参数 <code data-v-05acf1e8>Query String parameters</code></h3> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>必填</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>access_token</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>是</td><td data-v-05acf1e8>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank" data-v-05acf1e8>access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank" data-v-05acf1e8>authorizer_access_token</a></td></tr></table> <h3 id="请求体-Request-Payload" data-v-05acf1e8><a href="#请求体-Request-Payload" data-v-05acf1e8>#</a> 请求体 <code data-v-05acf1e8>Request Payload</code></h3> <p data-v-05acf1e8>无</p> <p data-v-05acf1e8><span id="apiresponse" data-v-05acf1e8></span></p> <h2 id="_3-返回参数" data-v-05acf1e8><a href="#_3-返回参数" data-v-05acf1e8>#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload" data-v-05acf1e8><a href="#返回体-Response-Payload" data-v-05acf1e8>#</a> 返回体 <code data-v-05acf1e8>Response Payload</code></h3> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>is_add_friend_reply_open</td><td data-v-05acf1e8>number</td><td data-v-05acf1e8>关注后自动回复是否开启(0-未开启 1-开启)</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>is_autoreply_open</td><td data-v-05acf1e8>number</td><td data-v-05acf1e8>消息自动回复是否开启(0-未开启 1-开启)</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>add_friend_autoreply_info</td><td data-v-05acf1e8><a href="#Res__add_friend_autoreply_info" data-v-05acf1e8>object</a></td><td data-v-05acf1e8>关注后自动回复的信息</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>message_default_autoreply_info</td><td data-v-05acf1e8><a href="#Res__message_default_autoreply_info" data-v-05acf1e8>object</a></td><td data-v-05acf1e8>消息自动回复的信息</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>keyword_autoreply_info</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info" data-v-05acf1e8>object</a></td><td data-v-05acf1e8>关键词自动回复的信息</td></tr></table> <p data-v-05acf1e8><span id="Res__add_friend_autoreply_info" data-v-05acf1e8></span></p> <h3 id="Res-add-friend-autoreply-info-Object-Payload" data-v-05acf1e8><a href="#Res-add-friend-autoreply-info-Object-Payload" data-v-05acf1e8>#</a> Res.add_friend_autoreply_info <code data-v-05acf1e8>Object Payload</code></h3> <p data-v-05acf1e8>关注后自动回复的信息</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>示例</th><th data-v-05acf1e8>说明</th><th data-v-05acf1e8>枚举</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>type</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>text</td><td data-v-05acf1e8>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td data-v-05acf1e8>text
+          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div><h1 id="获取自动回复规则"><a href="#获取自动回复规则">#</a> 获取自动回复规则</h1> <p><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank"><i></i> <span>调试诊断</span></a></p> <blockquote><p>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank">接口调用指南</a></p></blockquote> <p>接口英文名：getCurrentAutoreplyInfo</p> <p>获取公众号当前使用的自动回复规则，包括关注后自动回复、消息自动回复、关键词自动回复</p> <ol><li>第三方平台开发者可以通过本接口，在旗下公众号将业务授权给你后，立即通过本接口检测公众号的自动回复配置。</li> <li>本接口仅能获取公众号在公众平台官网的自动回复功能中设置的自动回复规则，若公众号自行开发实现自动回复，或通过第三方平台开发者来实现，则无法获取。</li> <li>认证/未认证的服务号/订阅号，以及接口测试号，均拥有该接口权限。</li> <li>从第三方平台的公众号登录授权机制上来说，该接口从属于消息与菜单权限集。</li> <li>本接口中返回的图片/语音/视频为临时素材（临时素材每次获取都不同，3天内有效，通过素材管理-获取临时素材接口来获取这些素材），本接口返回的图文消息为永久素材素材（通过素材管理-获取永久素材接口来获取这些素材）。</li></ol> <p><span id="apicalltype"></span></p> <h2 id="_1-调用方式"><a href="#_1-调用方式">#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用"><a href="#HTTPS-调用">#</a> HTTPS 调用</h3> <div><pre><code>GET https://api.weixin.qq.com/cgi-bin/get_current_autoreply_info?access_token<span>=</span>ACCESS_TOKEN
+</code></pre></div><h3 id="云调用"><a href="#云调用">#</a> 云调用</h3> <ul><li>本接口不支持云调用</li></ul> <h3 id="第三方调用"><a href="#第三方调用">#</a> 第三方调用</h3> <ul><li><p>本接口支持第三方平台代商家调用。</p></li> <li><p>该接口所属的权限集 id 为：1、3、15</p></li> <li><p>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer">authorizer_access_token<span></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer">第三方调用<span></span></a> 说明文档。</p></li></ul> <p><span id="apirequest"></span></p> <h2 id="_2-请求参数"><a href="#_2-请求参数">#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters"><a href="#查询参数-Query-String-parameters">#</a> 查询参数 <code>Query String parameters</code></h3> <table><tr><th>参数名</th><th>类型</th><th>必填</th><th>说明</th></tr> <tr><td>access_token</td><td>string</td><td>是</td><td>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank">access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank">authorizer_access_token</a></td></tr></table> <h3 id="请求体-Request-Payload"><a href="#请求体-Request-Payload">#</a> 请求体 <code>Request Payload</code></h3> <p>无</p> <p><span id="apiresponse"></span></p> <h2 id="_3-返回参数"><a href="#_3-返回参数">#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload"><a href="#返回体-Response-Payload">#</a> 返回体 <code>Response Payload</code></h3> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>is_add_friend_reply_open</td><td>number</td><td>关注后自动回复是否开启(0-未开启 1-开启)</td></tr> <tr><td>is_autoreply_open</td><td>number</td><td>消息自动回复是否开启(0-未开启 1-开启)</td></tr> <tr><td>add_friend_autoreply_info</td><td><a href="#Res__add_friend_autoreply_info">object</a></td><td>关注后自动回复的信息</td></tr> <tr><td>message_default_autoreply_info</td><td><a href="#Res__message_default_autoreply_info">object</a></td><td>消息自动回复的信息</td></tr> <tr><td>keyword_autoreply_info</td><td><a href="#Res__keyword_autoreply_info">object</a></td><td>关键词自动回复的信息</td></tr></table> <p><span id="Res__add_friend_autoreply_info"></span></p> <h3 id="Res-add-friend-autoreply-info-Object-Payload"><a href="#Res-add-friend-autoreply-info-Object-Payload">#</a> Res.add_friend_autoreply_info <code>Object Payload</code></h3> <p>关注后自动回复的信息</p> <table><tr><th>参数名</th><th>类型</th><th>示例</th><th>说明</th><th>枚举</th></tr> <tr><td>type</td><td>string</td><td>text</td><td>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td>text
 img
 voice
 video
-news</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>content</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>示例文本</td><td data-v-05acf1e8>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td data-v-05acf1e8>-</td></tr></table> <p data-v-05acf1e8><span id="Res__message_default_autoreply_info" data-v-05acf1e8></span></p> <h3 id="Res-message-default-autoreply-info-Object-Payload" data-v-05acf1e8><a href="#Res-message-default-autoreply-info-Object-Payload" data-v-05acf1e8>#</a> Res.message_default_autoreply_info <code data-v-05acf1e8>Object Payload</code></h3> <p data-v-05acf1e8>消息自动回复的信息</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>示例</th><th data-v-05acf1e8>说明</th><th data-v-05acf1e8>枚举</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>type</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>text</td><td data-v-05acf1e8>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td data-v-05acf1e8>text
+news</td></tr> <tr><td>content</td><td>string</td><td>示例文本</td><td>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td>-</td></tr></table> <p><span id="Res__message_default_autoreply_info"></span></p> <h3 id="Res-message-default-autoreply-info-Object-Payload"><a href="#Res-message-default-autoreply-info-Object-Payload">#</a> Res.message_default_autoreply_info <code>Object Payload</code></h3> <p>消息自动回复的信息</p> <table><tr><th>参数名</th><th>类型</th><th>示例</th><th>说明</th><th>枚举</th></tr> <tr><td>type</td><td>string</td><td>text</td><td>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td>text
 img
 voice
 video
-news</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>content</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>示例文本</td><td data-v-05acf1e8>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td data-v-05acf1e8>-</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info <code data-v-05acf1e8>Object Payload</code></h3> <p data-v-05acf1e8>关键词自动回复的信息</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>list</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info__list<Array>" data-v-05acf1e8>objarray</a></td><td data-v-05acf1e8>自动回复列表</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info__list<Array>" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-list-Array-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info.list(Array) <code data-v-05acf1e8>Object Payload</code></h3> <p data-v-05acf1e8>自动回复列表</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>rule_name</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>规则名称</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>create_time</td><td data-v-05acf1e8>number</td><td data-v-05acf1e8>创建时间</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>reply_mode</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>回复模式，reply_all代表全部回复，random_one代表随机回复其中一条</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>keyword_list_info</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info__list<Array>__keyword_list_info<Array>" data-v-05acf1e8>objarray</a></td><td data-v-05acf1e8>匹配的关键词列表</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>reply_list_info</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>" data-v-05acf1e8>objarray</a></td><td data-v-05acf1e8>回复列表</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info__list<Array>__keyword_list_info<Array>" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-keyword-list-info-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-list-Array-keyword-list-info-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info.list(Array).keyword_list_info<Array data-v-05acf1e8><code data-v-05acf1e8>Object Payload</code></Array></h3> <p data-v-05acf1e8>匹配的关键词列表</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>示例</th><th data-v-05acf1e8>说明</th><th data-v-05acf1e8>枚举</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>type</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>text</td><td data-v-05acf1e8>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video）</td><td data-v-05acf1e8>text
+news</td></tr> <tr><td>content</td><td>string</td><td>示例文本</td><td>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td>-</td></tr></table> <p><span id="Res__keyword_autoreply_info"></span></p> <h3 id="Res-keyword-autoreply-info-Object-Payload"><a href="#Res-keyword-autoreply-info-Object-Payload">#</a> Res.keyword_autoreply_info <code>Object Payload</code></h3> <p>关键词自动回复的信息</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>list</td><td><a href="#Res__keyword_autoreply_info__list<Array>">objarray</a></td><td>自动回复列表</td></tr></table> <p><span id="Res__keyword_autoreply_info__list<Array>"></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-Object-Payload"><a href="#Res-keyword-autoreply-info-list-Array-Object-Payload">#</a> Res.keyword_autoreply_info.list(Array) <code>Object Payload</code></h3> <p>自动回复列表</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>rule_name</td><td>string</td><td>规则名称</td></tr> <tr><td>create_time</td><td>number</td><td>创建时间</td></tr> <tr><td>reply_mode</td><td>string</td><td>回复模式，reply_all代表全部回复，random_one代表随机回复其中一条</td></tr> <tr><td>keyword_list_info</td><td><a href="#Res__keyword_autoreply_info__list<Array>__keyword_list_info<Array>">objarray</a></td><td>匹配的关键词列表</td></tr> <tr><td>reply_list_info</td><td><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>">objarray</a></td><td>回复列表</td></tr></table> <p><span id="Res__keyword_autoreply_info__list<Array>__keyword_list_info<Array>"></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-keyword-list-info-Object-Payload"><a href="#Res-keyword-autoreply-info-list-Array-keyword-list-info-Object-Payload">#</a> Res.keyword_autoreply_info.list(Array).keyword_list_info<Array><code>Object Payload</code></Array></h3> <p>匹配的关键词列表</p> <table><tr><th>参数名</th><th>类型</th><th>示例</th><th>说明</th><th>枚举</th></tr> <tr><td>type</td><td>string</td><td>text</td><td>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video）</td><td>text
 img
 voice
-video</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>content</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>示例文本</td><td data-v-05acf1e8>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td data-v-05acf1e8>-</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>match_mode</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>contain</td><td data-v-05acf1e8>匹配模式，contain代表消息中含有该关键词即可，equal表示消息内容必须和关键词严格相同</td><td data-v-05acf1e8>-</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array data-v-05acf1e8><code data-v-05acf1e8>Object Payload</code></Array></h3> <p data-v-05acf1e8>回复列表</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>示例</th><th data-v-05acf1e8>说明</th><th data-v-05acf1e8>枚举</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>type</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>text</td><td data-v-05acf1e8>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td data-v-05acf1e8>text
+video</td></tr> <tr><td>content</td><td>string</td><td>示例文本</td><td>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td>-</td></tr> <tr><td>match_mode</td><td>string</td><td>contain</td><td>匹配模式，contain代表消息中含有该关键词即可，equal表示消息内容必须和关键词严格相同</td><td>-</td></tr></table> <p><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>"></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-Object-Payload"><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-Object-Payload">#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array><code>Object Payload</code></Array></h3> <p>回复列表</p> <table><tr><th>参数名</th><th>类型</th><th>示例</th><th>说明</th><th>枚举</th></tr> <tr><td>type</td><td>string</td><td>text</td><td>自动回复的类型。关注后自动回复和消息自动回复的类型仅支持文本（text）、图片（img）、语音（voice）、视频（video），关键词自动回复则还多了图文消息（news）</td><td>text
 img
 voice
 video
-news</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>content</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>示例文本</td><td data-v-05acf1e8>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td data-v-05acf1e8>-</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>news_info</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info" data-v-05acf1e8>object</a></td><td data-v-05acf1e8>-</td><td data-v-05acf1e8>图文消息的信息</td><td data-v-05acf1e8>-</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array data-v-05acf1e8>.news_info <code data-v-05acf1e8>Object Payload</code></Array></h3> <p data-v-05acf1e8>图文消息的信息</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>list</td><td data-v-05acf1e8><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info__list<Array>" data-v-05acf1e8>objarray</a></td><td data-v-05acf1e8>图文消息列表</td></tr></table> <p data-v-05acf1e8><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info__list<Array>" data-v-05acf1e8></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-list-Object-Payload" data-v-05acf1e8><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-list-Object-Payload" data-v-05acf1e8>#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array data-v-05acf1e8>.news_info.list<Array data-v-05acf1e8><code data-v-05acf1e8>Object Payload</code></Array></Array></h3> <p data-v-05acf1e8>图文消息列表</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>参数名</th><th data-v-05acf1e8>类型</th><th data-v-05acf1e8>说明</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>title</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>图文消息的标题</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>digest</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>摘要</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>author</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>作者</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>show_cover</td><td data-v-05acf1e8>number</td><td data-v-05acf1e8>是否显示封面，0为不显示，1为显示</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>cover_url</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>封面图片的URL</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>content_url</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>正文的URL</td></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>source_url</td><td data-v-05acf1e8>string</td><td data-v-05acf1e8>原文的URL，若置空则无查看原文入口</td></tr></table> <p data-v-05acf1e8><span id="apinotes" data-v-05acf1e8></span></p> <h2 id="_4-注意事项" data-v-05acf1e8><a href="#_4-注意事项" data-v-05acf1e8>#</a> 4. 注意事项</h2> <p data-v-05acf1e8>本接口无特殊注意事项</p> <p data-v-05acf1e8><span id="apiexample" data-v-05acf1e8></span></p> <h2 id="_5-代码示例" data-v-05acf1e8><a href="#_5-代码示例" data-v-05acf1e8>#</a> 5. 代码示例</h2> <p data-v-05acf1e8>请求示例</p> <div data-v-05acf1e8><pre data-v-05acf1e8><code data-v-05acf1e8><span data-v-05acf1e8>{</span><span data-v-05acf1e8>}</span>
-</code></pre></div><p data-v-05acf1e8>返回示例</p> <div data-v-05acf1e8><pre data-v-05acf1e8><code data-v-05acf1e8><span data-v-05acf1e8>{</span> 
-   <span data-v-05acf1e8>&quot;is_add_friend_reply_open&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1</span><span data-v-05acf1e8>,</span> 
-   <span data-v-05acf1e8>&quot;is_autoreply_open&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1</span><span data-v-05acf1e8>,</span> 
-   <span data-v-05acf1e8>&quot;add_friend_autoreply_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>{</span> 
-       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;Thanks for your attention!&quot;</span>
-   <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-   <span data-v-05acf1e8>&quot;message_default_autoreply_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>{</span> 
-       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;Hello, this is autoreply!&quot;</span>
-   <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-   <span data-v-05acf1e8>&quot;keyword_autoreply_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>{</span> 
-       <span data-v-05acf1e8>&quot;list&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-           <span data-v-05acf1e8>{</span> 
-               <span data-v-05acf1e8>&quot;rule_name&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;autoreply-news&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;create_time&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1423028166</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;reply_all&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;keyword_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;match_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;contain&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;news测试&quot;</span><span data-v-05acf1e8>//此处content即为关键词内容</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;news&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;news_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>{</span> 
-                           <span data-v-05acf1e8>&quot;list&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                               <span data-v-05acf1e8>{</span> 
-                                   <span data-v-05acf1e8>&quot;title&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;it's news&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;author&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;jim&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;digest&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;it's digest&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;show_cover&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1</span><span data-v-05acf1e8>,</span>  <span data-v-05acf1e8>&quot;cover_url&quot;</span><span data-v-05acf1e8>:</span> &quot;http<span data-v-05acf1e8>:</span><span data-v-05acf1e8>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfKbE8sWdt2DDcL0dMfQWJWTVn1N8DxI0gcRmrtqBOuwQH</span>
+news</td></tr> <tr><td>content</td><td>string</td><td>示例文本</td><td>对于文本类型，content是文本内容，对于图文、图片、语音、视频类型，content是mediaID</td><td>-</td></tr> <tr><td>news_info</td><td><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info">object</a></td><td>-</td><td>图文消息的信息</td><td>-</td></tr></table> <p><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info"></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-Object-Payload"><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-Object-Payload">#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array>.news_info <code>Object Payload</code></Array></h3> <p>图文消息的信息</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>list</td><td><a href="#Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info__list<Array>">objarray</a></td><td>图文消息列表</td></tr></table> <p><span id="Res__keyword_autoreply_info__list<Array>__reply_list_info<Array>__news_info__list<Array>"></span></p> <h3 id="Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-list-Object-Payload"><a href="#Res-keyword-autoreply-info-list-Array-reply-list-info-news-info-list-Object-Payload">#</a> Res.keyword_autoreply_info.list(Array).reply_list_info<Array>.news_info.list<Array><code>Object Payload</code></Array></Array></h3> <p>图文消息列表</p> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>title</td><td>string</td><td>图文消息的标题</td></tr> <tr><td>digest</td><td>string</td><td>摘要</td></tr> <tr><td>author</td><td>string</td><td>作者</td></tr> <tr><td>show_cover</td><td>number</td><td>是否显示封面，0为不显示，1为显示</td></tr> <tr><td>cover_url</td><td>string</td><td>封面图片的URL</td></tr> <tr><td>content_url</td><td>string</td><td>正文的URL</td></tr> <tr><td>source_url</td><td>string</td><td>原文的URL，若置空则无查看原文入口</td></tr></table> <p><span id="apinotes"></span></p> <h2 id="_4-注意事项"><a href="#_4-注意事项">#</a> 4. 注意事项</h2> <p>本接口无特殊注意事项</p> <p><span id="apiexample"></span></p> <h2 id="_5-代码示例"><a href="#_5-代码示例">#</a> 5. 代码示例</h2> <p>请求示例</p> <div><pre><code><span>{</span><span>}</span>
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span> 
+   <span>&quot;is_add_friend_reply_open&quot;</span><span>:</span> <span>1</span><span>,</span> 
+   <span>&quot;is_autoreply_open&quot;</span><span>:</span> <span>1</span><span>,</span> 
+   <span>&quot;add_friend_autoreply_info&quot;</span><span>:</span> <span>{</span> 
+       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+       <span>&quot;content&quot;</span><span>:</span> <span>&quot;Thanks for your attention!&quot;</span>
+   <span>}</span><span>,</span> 
+   <span>&quot;message_default_autoreply_info&quot;</span><span>:</span> <span>{</span> 
+       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+       <span>&quot;content&quot;</span><span>:</span> <span>&quot;Hello, this is autoreply!&quot;</span>
+   <span>}</span><span>,</span> 
+   <span>&quot;keyword_autoreply_info&quot;</span><span>:</span> <span>{</span> 
+       <span>&quot;list&quot;</span><span>:</span> <span>[</span> 
+           <span>{</span> 
+               <span>&quot;rule_name&quot;</span><span>:</span> <span>&quot;autoreply-news&quot;</span><span>,</span> 
+               <span>&quot;create_time&quot;</span><span>:</span> <span>1423028166</span><span>,</span> 
+               <span>&quot;reply_mode&quot;</span><span>:</span> <span>&quot;reply_all&quot;</span><span>,</span> 
+               <span>&quot;keyword_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                       <span>&quot;match_mode&quot;</span><span>:</span> <span>&quot;contain&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;news测试&quot;</span><span>//此处content即为关键词内容</span>
+                   <span>}</span>
+               <span>]</span><span>,</span> 
+               <span>&quot;reply_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;news&quot;</span><span>,</span> 
+                       <span>&quot;news_info&quot;</span><span>:</span> <span>{</span> 
+                           <span>&quot;list&quot;</span><span>:</span> <span>[</span> 
+                               <span>{</span> 
+                                   <span>&quot;title&quot;</span><span>:</span> <span>&quot;it's news&quot;</span><span>,</span> 
+                                   <span>&quot;author&quot;</span><span>:</span> <span>&quot;jim&quot;</span><span>,</span> 
+                                   <span>&quot;digest&quot;</span><span>:</span> <span>&quot;it's digest&quot;</span><span>,</span> 
+                                   <span>&quot;show_cover&quot;</span><span>:</span> <span>1</span><span>,</span>  <span>&quot;cover_url&quot;</span><span>:</span> &quot;http<span>:</span><span>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfKbE8sWdt2DDcL0dMfQWJWTVn1N8DxI0gcRmrtqBOuwQH</span>
 
-euPKmFLK0ZQ/<span data-v-05acf1e8>0</span>&quot;<span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;content_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=203929886&amp;idx=1&amp;sn=628f964cf0c6d84c026881b6959aea8b#rd&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;source_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;http://www.url.com&quot;</span>
-                               <span data-v-05acf1e8>}</span>
-                           <span data-v-05acf1e8>]</span>
-                       <span data-v-05acf1e8>}</span>
-                   <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;news&quot;</span><span data-v-05acf1e8>,</span>
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span><span data-v-05acf1e8>&quot;KQb_w_Tiz-nSdVLoTV35Psmty8hGBulGhEdbb9SKs-o&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;news_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>{</span> 
-                           <span data-v-05acf1e8>&quot;list&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                               <span data-v-05acf1e8>{</span> 
-                                   <span data-v-05acf1e8>&quot;title&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;MULTI_NEWS&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;author&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;JIMZHENG&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;digest&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;show_cover&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>0</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;cover_url&quot;</span><span data-v-05acf1e8>:</span> &quot;http<span data-v-05acf1e8>:</span><span data-v-05acf1e8>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfK0HKuBIa1A1cypS0uY1wickv70iaY1gf3I1DTszuJoS3lAVLv</span>
+euPKmFLK0ZQ/<span>0</span>&quot;<span>,</span> 
+                                   <span>&quot;content_url&quot;</span><span>:</span> <span>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=203929886&amp;idx=1&amp;sn=628f964cf0c6d84c026881b6959aea8b#rd&quot;</span><span>,</span> 
+                                   <span>&quot;source_url&quot;</span><span>:</span> <span>&quot;http://www.url.com&quot;</span>
+                               <span>}</span>
+                           <span>]</span>
+                       <span>}</span>
+                   <span>}</span><span>,</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;news&quot;</span><span>,</span>
+                       <span>&quot;content&quot;</span><span>:</span><span>&quot;KQb_w_Tiz-nSdVLoTV35Psmty8hGBulGhEdbb9SKs-o&quot;</span><span>,</span> 
+                       <span>&quot;news_info&quot;</span><span>:</span> <span>{</span> 
+                           <span>&quot;list&quot;</span><span>:</span> <span>[</span> 
+                               <span>{</span> 
+                                   <span>&quot;title&quot;</span><span>:</span> <span>&quot;MULTI_NEWS&quot;</span><span>,</span> 
+                                   <span>&quot;author&quot;</span><span>:</span> <span>&quot;JIMZHENG&quot;</span><span>,</span> 
+                                   <span>&quot;digest&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                                   <span>&quot;show_cover&quot;</span><span>:</span> <span>0</span><span>,</span> 
+                                   <span>&quot;cover_url&quot;</span><span>:</span> &quot;http<span>:</span><span>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfK0HKuBIa1A1cypS0uY1wickv70iaY1gf3I1DTszuJoS3lAVLv</span>
 
-hTcm9sDA/<span data-v-05acf1e8>0</span>&quot;<span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;content_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=204013432&amp;idx=1&amp;sn=80ce6d9abcb832237bf86c87e50fda15#rd&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;source_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;&quot;</span>
-                               <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span>
-                               <span data-v-05acf1e8>{</span> 
-                                   <span data-v-05acf1e8>&quot;title&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;MULTI_NEWS4&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;author&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;JIMZHENG&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;digest&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;MULTI_NEWSMULTI_NEWSMULTI_NEWSMULTI_NEWSMULTI_NEWSMULT&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;show_cover&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1</span><span data-v-05acf1e8>,</span> 
-<span data-v-05acf1e8>&quot;cover_url&quot;</span><span data-v-05acf1e8>:</span> &quot;http<span data-v-05acf1e8>:</span><span data-v-05acf1e8>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfKbE8sWdt2DDcL0dMfQWJWTVn1N8DxI0gcRmrtqBOuwQ</span>
+hTcm9sDA/<span>0</span>&quot;<span>,</span> 
+                                   <span>&quot;content_url&quot;</span><span>:</span> <span>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=204013432&amp;idx=1&amp;sn=80ce6d9abcb832237bf86c87e50fda15#rd&quot;</span><span>,</span> 
+                                   <span>&quot;source_url&quot;</span><span>:</span> <span>&quot;&quot;</span>
+                               <span>}</span><span>,</span>
+                               <span>{</span> 
+                                   <span>&quot;title&quot;</span><span>:</span> <span>&quot;MULTI_NEWS4&quot;</span><span>,</span> 
+                                   <span>&quot;author&quot;</span><span>:</span> <span>&quot;JIMZHENG&quot;</span><span>,</span> 
+                                   <span>&quot;digest&quot;</span><span>:</span> <span>&quot;MULTI_NEWSMULTI_NEWSMULTI_NEWSMULTI_NEWSMULTI_NEWSMULT&quot;</span><span>,</span> 
+                                   <span>&quot;show_cover&quot;</span><span>:</span> <span>1</span><span>,</span> 
+<span>&quot;cover_url&quot;</span><span>:</span> &quot;http<span>:</span><span>//mmbiz.qpic.cn/mmbiz/GE7et87vE9vicuCibqXsX9GPPLuEtBfXfKbE8sWdt2DDcL0dMfQWJWTVn1N8DxI0gcRmrtqBOuwQ</span>
 
-HeuPKmFLK0ZQ/<span data-v-05acf1e8>0</span>&quot;<span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;content_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=204013432&amp;idx=5&amp;sn=b4ef73a915e7c2265e437096582774af#rd&quot;</span><span data-v-05acf1e8>,</span> 
-                                   <span data-v-05acf1e8>&quot;source_url&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;&quot;</span>
-                               <span data-v-05acf1e8>}</span>
-                           <span data-v-05acf1e8>]</span>
-                       <span data-v-05acf1e8>}</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span>
-           <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-           <span data-v-05acf1e8>{</span> 
-               <span data-v-05acf1e8>&quot;rule_name&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;autoreply-voice&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;create_time&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1423027971</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;random_one&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;keyword_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;match_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;contain&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;voice测试&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;voice&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;NESsxgHEvAcg3egJTtYj4uG1PTL6iPhratdWKDLAXYErhN6oEEfMdVyblWtBY5vp&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span>
-           <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-           <span data-v-05acf1e8>{</span> 
-               <span data-v-05acf1e8>&quot;rule_name&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;autoreply-text&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;create_time&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1423027926</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;random_one&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;keyword_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;match_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;contain&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text测试&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;hello!text!&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span>
-           <span data-v-05acf1e8>}</span><span data-v-05acf1e8>,</span> 
-           <span data-v-05acf1e8>{</span> 
-               <span data-v-05acf1e8>&quot;rule_name&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;autoreply-video&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;create_time&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>1423027801</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;random_one&quot;</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;keyword_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                       <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;text&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;match_mode&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;equal&quot;</span><span data-v-05acf1e8>,</span> 
-                       <span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;video测试&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span><span data-v-05acf1e8>,</span> 
-               <span data-v-05acf1e8>&quot;reply_list_info&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>[</span> 
-                   <span data-v-05acf1e8>{</span> 
-                 <span data-v-05acf1e8>&quot;type&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;video&quot;</span><span data-v-05acf1e8>,</span> 
-<span data-v-05acf1e8>&quot;content&quot;</span><span data-v-05acf1e8>:</span> <span data-v-05acf1e8>&quot;http://61.182.133.153/vweixinp.tc.qq.com/1007_114bcede9a2244eeb5ab7f76d951df5f.f10.mp4?vkey=7183E5C952B16C3AB1991BA8138673DE1037CB82A29801A504B64A77F691BF9DF7AD054A9B7FE683&amp;sha=0&amp;save=1&quot;</span>
-                   <span data-v-05acf1e8>}</span>
-               <span data-v-05acf1e8>]</span>
-           <span data-v-05acf1e8>}</span>
-       <span data-v-05acf1e8>]</span>
-   <span data-v-05acf1e8>}</span>
-<span data-v-05acf1e8>}</span>
-</code></pre></div><p data-v-05acf1e8><span id="apierrcode" data-v-05acf1e8></span></p> <h2 id="_6-错误码" data-v-05acf1e8><a href="#_6-错误码" data-v-05acf1e8>#</a> 6. 错误码</h2> <p data-v-05acf1e8>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer" data-v-05acf1e8>通用错误码<span data-v-05acf1e8 data-v-05acf1e8></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer" data-v-05acf1e8>API 诊断工具<span data-v-05acf1e8 data-v-05acf1e8></span></a> 辅助定位和分析问题。</p> <table data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>错误码</th><th data-v-05acf1e8>错误描述</th><th data-v-05acf1e8>解决方案</th></tr> <tr data-v-05acf1e8><td data-v-05acf1e8>0</td><td data-v-05acf1e8>ok或者in a normal state</td><td data-v-05acf1e8>ok是指从不正常变成正常 in a normal state是指本来就正常</td></tr></table> <p data-v-05acf1e8><span id="apiauthtips" data-v-05acf1e8></span></p> <h2 id="_7-适用范围" data-v-05acf1e8><a href="#_7-适用范围" data-v-05acf1e8>#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;" data-v-05acf1e8>本接口在不同账号类型下的可调用情况：</div> <div data-v-05acf1e8><table data-v-05acf1e8><thead data-v-05acf1e8><tr data-v-05acf1e8><th data-v-05acf1e8>公众号</th><th data-v-05acf1e8>服务号</th></tr></thead> <tbody data-v-05acf1e8><tr data-v-05acf1e8><td data-v-05acf1e8>✔</td> <td data-v-05acf1e8>✔</td></tr></tbody></table></div> <div data-v-05acf1e8><ul style="list-style-type: disc; padding-left: 20px;" data-v-05acf1e8><li data-v-05acf1e8>✔：该账号可调用此接口</li><li data-v-05acf1e8>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
+HeuPKmFLK0ZQ/<span>0</span>&quot;<span>,</span> 
+                                   <span>&quot;content_url&quot;</span><span>:</span> <span>&quot;http://mp.weixin.qq.com/s?__biz=MjM5ODUwNTM3Ng==&amp;mid=204013432&amp;idx=5&amp;sn=b4ef73a915e7c2265e437096582774af#rd&quot;</span><span>,</span> 
+                                   <span>&quot;source_url&quot;</span><span>:</span> <span>&quot;&quot;</span>
+                               <span>}</span>
+                           <span>]</span>
+                       <span>}</span>
+                   <span>}</span>
+               <span>]</span>
+           <span>}</span><span>,</span> 
+           <span>{</span> 
+               <span>&quot;rule_name&quot;</span><span>:</span> <span>&quot;autoreply-voice&quot;</span><span>,</span> 
+               <span>&quot;create_time&quot;</span><span>:</span> <span>1423027971</span><span>,</span> 
+               <span>&quot;reply_mode&quot;</span><span>:</span> <span>&quot;random_one&quot;</span><span>,</span> 
+               <span>&quot;keyword_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                       <span>&quot;match_mode&quot;</span><span>:</span> <span>&quot;contain&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;voice测试&quot;</span>
+                   <span>}</span>
+               <span>]</span><span>,</span> 
+               <span>&quot;reply_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;voice&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;NESsxgHEvAcg3egJTtYj4uG1PTL6iPhratdWKDLAXYErhN6oEEfMdVyblWtBY5vp&quot;</span>
+                   <span>}</span>
+               <span>]</span>
+           <span>}</span><span>,</span> 
+           <span>{</span> 
+               <span>&quot;rule_name&quot;</span><span>:</span> <span>&quot;autoreply-text&quot;</span><span>,</span> 
+               <span>&quot;create_time&quot;</span><span>:</span> <span>1423027926</span><span>,</span> 
+               <span>&quot;reply_mode&quot;</span><span>:</span> <span>&quot;random_one&quot;</span><span>,</span> 
+               <span>&quot;keyword_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                       <span>&quot;match_mode&quot;</span><span>:</span> <span>&quot;contain&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;text测试&quot;</span>
+                   <span>}</span>
+               <span>]</span><span>,</span> 
+               <span>&quot;reply_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;hello!text!&quot;</span>
+                   <span>}</span>
+               <span>]</span>
+           <span>}</span><span>,</span> 
+           <span>{</span> 
+               <span>&quot;rule_name&quot;</span><span>:</span> <span>&quot;autoreply-video&quot;</span><span>,</span> 
+               <span>&quot;create_time&quot;</span><span>:</span> <span>1423027801</span><span>,</span> 
+               <span>&quot;reply_mode&quot;</span><span>:</span> <span>&quot;random_one&quot;</span><span>,</span> 
+               <span>&quot;keyword_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                       <span>&quot;type&quot;</span><span>:</span> <span>&quot;text&quot;</span><span>,</span> 
+                       <span>&quot;match_mode&quot;</span><span>:</span> <span>&quot;equal&quot;</span><span>,</span> 
+                       <span>&quot;content&quot;</span><span>:</span> <span>&quot;video测试&quot;</span>
+                   <span>}</span>
+               <span>]</span><span>,</span> 
+               <span>&quot;reply_list_info&quot;</span><span>:</span> <span>[</span> 
+                   <span>{</span> 
+                 <span>&quot;type&quot;</span><span>:</span> <span>&quot;video&quot;</span><span>,</span> 
+<span>&quot;content&quot;</span><span>:</span> <span>&quot;http://61.182.133.153/vweixinp.tc.qq.com/1007_114bcede9a2244eeb5ab7f76d951df5f.f10.mp4?vkey=7183E5C952B16C3AB1991BA8138673DE1037CB82A29801A504B64A77F691BF9DF7AD054A9B7FE683&amp;sha=0&amp;save=1&quot;</span>
+                   <span>}</span>
+               <span>]</span>
+           <span>}</span>
+       <span>]</span>
+   <span>}</span>
+<span>}</span>
+</code></pre></div><p><span id="apierrcode"></span></p> <h2 id="_6-错误码"><a href="#_6-错误码">#</a> 6. 错误码</h2> <p>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer">通用错误码<span></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer">API 诊断工具<span></span></a> 辅助定位和分析问题。</p> <table><tr><th>错误码</th><th>错误描述</th><th>解决方案</th></tr> <tr><td>0</td><td>ok或者in a normal state</td><td>ok是指从不正常变成正常 in a normal state是指本来就正常</td></tr></table> <p><span id="apiauthtips"></span></p> <h2 id="_7-适用范围"><a href="#_7-适用范围">#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;">本接口在不同账号类型下的可调用情况：</div> <div><table><thead><tr><th>公众号</th><th>服务号</th></tr></thead> <tbody><tr><td>✔</td> <td>✔</td></tr></tbody></table></div> <div><ul style="list-style-type: disc; padding-left: 20px;"><li>✔：该账号可调用此接口</li><li>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
     
   </body>
 </html>

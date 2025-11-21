@@ -17,7 +17,7 @@
     <link rel="stylesheet" href="https://res.wx.qq.com/wxdoc/dist/assets/css/0.styles.9d4f6146.css">
   </head>
   <body>
-    <div id="app" data-server-rendered="true"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
+    <div id="app"><div><div><header><div><a href="/doc/"><div><span></span></div></a> <span></span> <div><a><span>服务号</span> <span></span></a> <ul style="display:none;"><li><!----> <a href="/miniprogram/dev/framework/">
   小程序
 </a></li><li><!----> <a href="/minigame/introduction/">
   小游戏
@@ -47,169 +47,169 @@
           指南
           </a> <!----></div> <!----></li><li style="display:;"><div><a href="/doc/service/api/" target="_self">
           服务端 API
-          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div data-v-6b46b2c0><h1 id="行驶证识别" data-v-6b46b2c0><a href="#行驶证识别" data-v-6b46b2c0>#</a> 行驶证识别</h1> <p data-v-6b46b2c0><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank" data-v-6b46b2c0><i data-v-6b46b2c0></i> <span data-v-6b46b2c0>调试诊断</span></a></p> <blockquote data-v-6b46b2c0><p data-v-6b46b2c0>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank" data-v-6b46b2c0>接口调用指南</a></p></blockquote> <p data-v-6b46b2c0>接口英文名：drivingocr</p> <p data-v-6b46b2c0>提供机动车行驶证信息OCR识别</p> <p data-v-6b46b2c0><span id="apicalltype" data-v-6b46b2c0></span></p> <h2 id="_1-调用方式" data-v-6b46b2c0><a href="#_1-调用方式" data-v-6b46b2c0>#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用" data-v-6b46b2c0><a href="#HTTPS-调用" data-v-6b46b2c0>#</a> HTTPS 调用</h3> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0>POST https://api.weixin.qq.com/cv/ocr/driving?access_token<span data-v-6b46b2c0>=</span>ACCESS_TOCKEN<span data-v-6b46b2c0>&amp;</span><span data-v-6b46b2c0>img_url</span><span data-v-6b46b2c0>=</span>ENCODE_URL
-</code></pre></div><h3 id="云调用" data-v-6b46b2c0><a href="#云调用" data-v-6b46b2c0>#</a> 云调用</h3> <ul data-v-6b46b2c0><li data-v-6b46b2c0><p data-v-6b46b2c0>调用方法：ocr.drivingLicense</p></li> <li data-v-6b46b2c0><p data-v-6b46b2c0>出入参和 HTTPS 调用相同，调用方式可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html" target="_blank" rel="noopener noreferrer" data-v-6b46b2c0>云调用<span data-v-6b46b2c0 data-v-6b46b2c0></span></a> 说明文档</p></li></ul> <h3 id="第三方调用" data-v-6b46b2c0><a href="#第三方调用" data-v-6b46b2c0>#</a> 第三方调用</h3> <ul data-v-6b46b2c0><li data-v-6b46b2c0><p data-v-6b46b2c0>本接口支持第三方平台代商家调用。</p></li> <li data-v-6b46b2c0><p data-v-6b46b2c0>该接口所属的权限集 id 为：117</p></li> <li data-v-6b46b2c0><p data-v-6b46b2c0>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer" data-v-6b46b2c0>authorizer_access_token<span data-v-6b46b2c0 data-v-6b46b2c0></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer" data-v-6b46b2c0>第三方调用<span data-v-6b46b2c0 data-v-6b46b2c0></span></a> 说明文档。</p></li></ul> <p data-v-6b46b2c0><span id="apirequest" data-v-6b46b2c0></span></p> <h2 id="_2-请求参数" data-v-6b46b2c0><a href="#_2-请求参数" data-v-6b46b2c0>#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters" data-v-6b46b2c0><a href="#查询参数-Query-String-parameters" data-v-6b46b2c0>#</a> 查询参数 <code data-v-6b46b2c0>Query String parameters</code></h3> <table data-v-6b46b2c0><tr data-v-6b46b2c0><th data-v-6b46b2c0>参数名</th><th data-v-6b46b2c0>类型</th><th data-v-6b46b2c0>必填</th><th data-v-6b46b2c0>示例</th><th data-v-6b46b2c0>说明</th></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>access_token</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>是</td><td data-v-6b46b2c0>ACCESS_TOCKEN</td><td data-v-6b46b2c0>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank" data-v-6b46b2c0>access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank" data-v-6b46b2c0>authorizer_access_token</a></td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>img_url</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>否</td><td data-v-6b46b2c0>ENCODE_URL</td><td data-v-6b46b2c0>要检测的图片 url，传这个则不用传 img 参数。</td></tr></table> <h3 id="请求体-Request-Payload" data-v-6b46b2c0><a href="#请求体-Request-Payload" data-v-6b46b2c0>#</a> 请求体 <code data-v-6b46b2c0>Request Payload</code></h3> <table data-v-6b46b2c0><tr data-v-6b46b2c0><th data-v-6b46b2c0>参数名</th><th data-v-6b46b2c0>类型</th><th data-v-6b46b2c0>必填</th><th data-v-6b46b2c0>说明</th></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>img</td><td data-v-6b46b2c0>formdata</td><td data-v-6b46b2c0>是</td><td data-v-6b46b2c0>form-data 中媒体文件标识，有filename、filelength、content-type等信息，传这个则不用传 img_url。</td></tr></table> <p data-v-6b46b2c0><span id="apiresponse" data-v-6b46b2c0></span></p> <h2 id="_3-返回参数" data-v-6b46b2c0><a href="#_3-返回参数" data-v-6b46b2c0>#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload" data-v-6b46b2c0><a href="#返回体-Response-Payload" data-v-6b46b2c0>#</a> 返回体 <code data-v-6b46b2c0>Response Payload</code></h3> <table data-v-6b46b2c0><tr data-v-6b46b2c0><th data-v-6b46b2c0>参数名</th><th data-v-6b46b2c0>类型</th><th data-v-6b46b2c0>说明</th></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>errcode</td><td data-v-6b46b2c0>number</td><td data-v-6b46b2c0>错误码</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>errmsg</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>错误信息</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>plate_num</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>车牌号码</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>vehicle_type</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>车辆类型</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>owner</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>所有人</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>addr</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>住址</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>use_character</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>使用性质</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>model</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>品牌型号</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>vin</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>车辆识别代号</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>engine_num</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>发动机号码</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>register_date</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>注册日期</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>issue_date</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>发证日期</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>plate_num_b</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>车牌号码</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>record</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>号牌</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>passengers_num</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>核定载人数</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>total_quality</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>总质量</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>prepare_quality</td><td data-v-6b46b2c0>string</td><td data-v-6b46b2c0>整备质量</td></tr></table> <p data-v-6b46b2c0><span id="apinotes" data-v-6b46b2c0></span></p> <h2 id="_4-注意事项" data-v-6b46b2c0><a href="#_4-注意事项" data-v-6b46b2c0>#</a> 4. 注意事项</h2> <ul data-v-6b46b2c0><li data-v-6b46b2c0>支持已认证的订阅号、服务号、企业号、小程序可直接调用，次数限制为100次/天。如有更高额度调用需求，可前往<a href="https://fuwu.weixin.qq.com/service/detail/000ce4cec24ca026d37900ed551415" target="_blank" data-v-6b46b2c0>服务平台</a>进行购买。</li> <li data-v-6b46b2c0>使用 Tips 此接口为后台接口，可基于自有业务承载情况，搭配小程序的拍照、相册选照等一起使用，即可完成照片的采集、上传、识别、信息返回等流程，用于需要基于身份证、银行卡等实体卡或证，采集照片或文字信息等的业务场景。</li> <li data-v-6b46b2c0>图片说明 文件大小限制：小于2M</li> <li data-v-6b46b2c0>图片支持使用img参数实时上传，也支持使用img_url参数传送图片地址，由微信后台下载图片进行识别。type 有两种类型</li></ul> <p data-v-6b46b2c0><span id="apiexample" data-v-6b46b2c0></span></p> <h2 id="_5-代码示例" data-v-6b46b2c0><a href="#_5-代码示例" data-v-6b46b2c0>#</a> 5. 代码示例</h2> <h3 id="_5-1-上传文件请求" data-v-6b46b2c0><a href="#_5-1-上传文件请求" data-v-6b46b2c0>#</a> 5.1 上传文件请求</h3> <p data-v-6b46b2c0>请求示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>curl</span> <span data-v-6b46b2c0>-F</span> <span data-v-6b46b2c0>'img=@test.jpg'</span> <span data-v-6b46b2c0>&quot;https://api.weixin.qq.com/cv/ocr/driving?access_token=ACCESS_TOCKEN&quot;</span>
-</code></pre></div><p data-v-6b46b2c0>返回示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>{</span>
-    <span data-v-6b46b2c0>&quot;errcode&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>0</span><span data-v-6b46b2c0>,</span>
-    <span data-v-6b46b2c0>&quot;errmsg&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;ok&quot;</span><span data-v-6b46b2c0>,</span>
-    <span data-v-6b46b2c0>&quot;plate_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;粤xxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车牌号码</span>
-    <span data-v-6b46b2c0>&quot;vehicle_type&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;小型普通客车&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车辆类型</span>
-    <span data-v-6b46b2c0>&quot;owner&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;东莞市xxxxx机械厂&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//所有人</span>
-    <span data-v-6b46b2c0>&quot;addr&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;广东省东莞市xxxxx号&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//住址</span>
-    <span data-v-6b46b2c0>&quot;use_character&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;非营运&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//使用性质</span>
-    <span data-v-6b46b2c0>&quot;model&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;江淮牌HFCxxxxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//品牌型号</span>
-    <span data-v-6b46b2c0>&quot;vin&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;LJ166xxxxxxxx51&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车辆识别代号</span>
-    <span data-v-6b46b2c0>&quot;engine_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;J3xxxxx3&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//发动机号码</span>
-    <span data-v-6b46b2c0>&quot;register_date&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-06&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//注册日期</span>
-    <span data-v-6b46b2c0>&quot;issue_date&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-01&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//发证日期</span>
-    <span data-v-6b46b2c0>&quot;plate_num_b&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;粤xxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车牌号码</span>
-    <span data-v-6b46b2c0>&quot;record&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;441xxxxxx3&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//号牌</span>
-    <span data-v-6b46b2c0>&quot;passengers_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;7人&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//核定载人数</span>
-    <span data-v-6b46b2c0>&quot;total_quality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2700kg&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//总质量</span>
-    <span data-v-6b46b2c0>&quot;prepare_quality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;1995kg&quot;</span> <span data-v-6b46b2c0>//整备质量,</span>
-    <span data-v-6b46b2c0>&quot;overall_size&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;4582x1795x1458mm&quot;</span> <span data-v-6b46b2c0>//外廓尺寸,</span>
-    <span data-v-6b46b2c0>&quot;card_position_front&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//卡片正面位置（检测到卡片正面才会返回）</span>
-        <span data-v-6b46b2c0>&quot;pos&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-            <span data-v-6b46b2c0>&quot;left_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>119</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2925</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1435</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2887</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1435</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3793</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;left_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>119</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span>
-        <span data-v-6b46b2c0>}</span>
-    <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-    <span data-v-6b46b2c0>&quot;card_position_back&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//卡片反面位置（检测到卡片反面才会返回）</span>
-        <span data-v-6b46b2c0>&quot;pos&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-            <span data-v-6b46b2c0>&quot;left_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1523</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2849</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2898</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2887</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2927</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;left_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1523</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span>
-        <span data-v-6b46b2c0>}</span>
-    <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-    <span data-v-6b46b2c0>&quot;img_size&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//图片大小</span>
-        <span data-v-6b46b2c0>&quot;w&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3120</span><span data-v-6b46b2c0>,</span> 
-        <span data-v-6b46b2c0>&quot;h&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>4208</span>
-    <span data-v-6b46b2c0>}</span>
-<span data-v-6b46b2c0>}</span>
-</code></pre></div><h3 id="_5-2-上传链接请求" data-v-6b46b2c0><a href="#_5-2-上传链接请求" data-v-6b46b2c0>#</a> 5.2 上传链接请求</h3> <p data-v-6b46b2c0>请求示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>curl</span> https://api.weixin.qq.com/cv/ocr/driving?img_url<span data-v-6b46b2c0>=</span>ENCODE_URL<span data-v-6b46b2c0>&amp;</span><span data-v-6b46b2c0>access_token</span><span data-v-6b46b2c0>=</span>ACCESS_TOCKEN
-</code></pre></div><p data-v-6b46b2c0>返回示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>{</span>
-    <span data-v-6b46b2c0>&quot;errcode&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>0</span><span data-v-6b46b2c0>,</span>
-    <span data-v-6b46b2c0>&quot;errmsg&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;ok&quot;</span><span data-v-6b46b2c0>,</span>
-    <span data-v-6b46b2c0>&quot;plate_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;粤xxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车牌号码</span>
-    <span data-v-6b46b2c0>&quot;vehicle_type&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;小型普通客车&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车辆类型</span>
-    <span data-v-6b46b2c0>&quot;owner&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;东莞市xxxxx机械厂&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//所有人</span>
-    <span data-v-6b46b2c0>&quot;addr&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;广东省东莞市xxxxx号&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//住址</span>
-    <span data-v-6b46b2c0>&quot;use_character&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;非营运&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//使用性质</span>
-    <span data-v-6b46b2c0>&quot;model&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;江淮牌HFCxxxxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//品牌型号</span>
-    <span data-v-6b46b2c0>&quot;vin&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;LJ166xxxxxxxx51&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车辆识别代号</span>
-    <span data-v-6b46b2c0>&quot;engine_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;J3xxxxx3&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//发动机号码</span>
-    <span data-v-6b46b2c0>&quot;register_date&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-06&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//注册日期</span>
-    <span data-v-6b46b2c0>&quot;issue_date&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-01&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//发证日期</span>
-    <span data-v-6b46b2c0>&quot;plate_num_b&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;粤xxxxx&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//车牌号码</span>
-    <span data-v-6b46b2c0>&quot;record&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;441xxxxxx3&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//号牌</span>
-    <span data-v-6b46b2c0>&quot;passengers_num&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;7人&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//核定载人数</span>
-    <span data-v-6b46b2c0>&quot;total_quality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2700kg&quot;</span><span data-v-6b46b2c0>,</span> <span data-v-6b46b2c0>//总质量</span>
-    <span data-v-6b46b2c0>&quot;prepare_quality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;1995kg&quot;</span> <span data-v-6b46b2c0>//整备质量,</span>
-    <span data-v-6b46b2c0>&quot;overall_size&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;4582x1795x1458mm&quot;</span> <span data-v-6b46b2c0>//外廓尺寸,</span>
-    <span data-v-6b46b2c0>&quot;card_position_front&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//卡片正面位置（检测到卡片正面才会返回）</span>
-        <span data-v-6b46b2c0>&quot;pos&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-            <span data-v-6b46b2c0>&quot;left_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>119</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2925</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1435</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2887</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1435</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3793</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;left_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>119</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span>
-        <span data-v-6b46b2c0>}</span>
-    <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-    <span data-v-6b46b2c0>&quot;card_position_back&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//卡片反面位置（检测到卡片反面才会返回）</span>
-        <span data-v-6b46b2c0>&quot;pos&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-            <span data-v-6b46b2c0>&quot;left_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1523</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2849</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_top&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2898</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2887</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;right_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>2927</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-            <span data-v-6b46b2c0>&quot;left_bottom&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span>
-                <span data-v-6b46b2c0>&quot;x&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>1523</span><span data-v-6b46b2c0>,</span> 
-                <span data-v-6b46b2c0>&quot;y&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3831</span>
-            <span data-v-6b46b2c0>}</span>
-        <span data-v-6b46b2c0>}</span>
-    <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>,</span> 
-    <span data-v-6b46b2c0>&quot;img_size&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>{</span><span data-v-6b46b2c0>//图片大小</span>
-        <span data-v-6b46b2c0>&quot;w&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>3120</span><span data-v-6b46b2c0>,</span> 
-        <span data-v-6b46b2c0>&quot;h&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>4208</span>
-    <span data-v-6b46b2c0>}</span>
-<span data-v-6b46b2c0>}</span>
-</code></pre></div><h3 id="_5-3-云函数调用示例" data-v-6b46b2c0><a href="#_5-3-云函数调用示例" data-v-6b46b2c0>#</a> 5.3 云函数调用示例</h3> <p data-v-6b46b2c0>请求示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>const</span> cloud <span data-v-6b46b2c0>=</span> <span data-v-6b46b2c0>require</span><span data-v-6b46b2c0>(</span><span data-v-6b46b2c0>'wx-server-sdk'</span><span data-v-6b46b2c0>)</span>
-cloud<span data-v-6b46b2c0>.</span><span data-v-6b46b2c0>init</span><span data-v-6b46b2c0>(</span><span data-v-6b46b2c0>{</span>
-  <span data-v-6b46b2c0>env</span><span data-v-6b46b2c0>:</span> cloud<span data-v-6b46b2c0>.</span><span data-v-6b46b2c0>DYNAMIC_CURRENT_ENV</span><span data-v-6b46b2c0>,</span>
-<span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>)</span>
-exports<span data-v-6b46b2c0>.</span><span data-v-6b46b2c0>main</span> <span data-v-6b46b2c0>=</span> <span data-v-6b46b2c0>async</span> <span data-v-6b46b2c0>(</span><span data-v-6b46b2c0>event<span data-v-6b46b2c0>,</span> context</span><span data-v-6b46b2c0>)</span> <span data-v-6b46b2c0>=&gt;</span> <span data-v-6b46b2c0>{</span>
-  <span data-v-6b46b2c0>try</span> <span data-v-6b46b2c0>{</span>
-    <span data-v-6b46b2c0>const</span> result <span data-v-6b46b2c0>=</span> <span data-v-6b46b2c0>await</span> cloud<span data-v-6b46b2c0>.</span>openapi<span data-v-6b46b2c0>.</span>ocr<span data-v-6b46b2c0>.</span><span data-v-6b46b2c0>vehicleLicense</span><span data-v-6b46b2c0>(</span><span data-v-6b46b2c0>{</span>
-        <span data-v-6b46b2c0>&quot;type&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>'photo'</span><span data-v-6b46b2c0>,</span>
-        <span data-v-6b46b2c0>&quot;imgUrl&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>'ENCODE_URL'</span>
-      <span data-v-6b46b2c0>}</span><span data-v-6b46b2c0>)</span>
-    <span data-v-6b46b2c0>return</span> result
-  <span data-v-6b46b2c0>}</span> <span data-v-6b46b2c0>catch</span> <span data-v-6b46b2c0>(</span>err<span data-v-6b46b2c0>)</span> <span data-v-6b46b2c0>{</span>
-    <span data-v-6b46b2c0>return</span> err
-  <span data-v-6b46b2c0>}</span>
-<span data-v-6b46b2c0>}</span>
-</code></pre></div><p data-v-6b46b2c0>返回示例</p> <div data-v-6b46b2c0><pre data-v-6b46b2c0><code data-v-6b46b2c0><span data-v-6b46b2c0>{</span>
-  <span data-v-6b46b2c0>&quot;vehicleType&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;小型普通客⻋&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;owner&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;东莞市xxxxx机械厂&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;addr&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;广东省东莞市xxxxx号&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;useCharacter&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;非营运&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;model&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;江淮牌HFCxxxxxxx&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;vin&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;LJ166xxxxxxxx51&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;engineNum&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;J3xxxxx3&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;registerDate&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-06&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;issueDate&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2018-07-01&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;plateNumB&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;粤xxxxx&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;record&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;441xxxxxx3&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;passengersNum&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;7人&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;totalQuality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;2700kg&quot;</span><span data-v-6b46b2c0>,</span>
-  <span data-v-6b46b2c0>&quot;prepareQuality&quot;</span><span data-v-6b46b2c0>:</span> <span data-v-6b46b2c0>&quot;1995kg&quot;</span>
-<span data-v-6b46b2c0>}</span>
-</code></pre></div><p data-v-6b46b2c0><span id="apierrcode" data-v-6b46b2c0></span></p> <h2 id="_6-错误码" data-v-6b46b2c0><a href="#_6-错误码" data-v-6b46b2c0>#</a> 6. 错误码</h2> <p data-v-6b46b2c0>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer" data-v-6b46b2c0>通用错误码<span data-v-6b46b2c0 data-v-6b46b2c0></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer" data-v-6b46b2c0>API 诊断工具<span data-v-6b46b2c0 data-v-6b46b2c0></span></a> 辅助定位和分析问题。</p> <table data-v-6b46b2c0><tr data-v-6b46b2c0><th data-v-6b46b2c0>错误码</th><th data-v-6b46b2c0>错误描述</th><th data-v-6b46b2c0>解决方案</th></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>-1</td><td data-v-6b46b2c0>system error</td><td data-v-6b46b2c0>系统繁忙，此时请开发者稍候再试</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>40001</td><td data-v-6b46b2c0>invalid credential  access_token isinvalid or not latest</td><td data-v-6b46b2c0>获取 access_token 时 AppSecret 错误，或者 access_token 无效。请开发者认真比对 AppSecret 的正确性，或查看是否正在为恰当的公众号调用接口</td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>101000</td><td data-v-6b46b2c0>invalid image url</td><td data-v-6b46b2c0></td></tr> <tr data-v-6b46b2c0><td data-v-6b46b2c0>101003</td><td data-v-6b46b2c0>not enough market quota</td><td data-v-6b46b2c0></td></tr></table> <p data-v-6b46b2c0><span id="apiauthtips" data-v-6b46b2c0></span></p> <h2 id="_7-适用范围" data-v-6b46b2c0><a href="#_7-适用范围" data-v-6b46b2c0>#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;" data-v-6b46b2c0>本接口在不同账号类型下的可调用情况：</div> <div data-v-6b46b2c0><table data-v-6b46b2c0><thead data-v-6b46b2c0><tr data-v-6b46b2c0><th data-v-6b46b2c0>小程序</th><th data-v-6b46b2c0>公众号</th><th data-v-6b46b2c0>服务号</th></tr></thead> <tbody data-v-6b46b2c0><tr data-v-6b46b2c0><td data-v-6b46b2c0>✔</td> <td data-v-6b46b2c0>仅认证</td> <td data-v-6b46b2c0>仅认证</td></tr></tbody></table></div> <div data-v-6b46b2c0><ul style="list-style-type: disc; padding-left: 20px;" data-v-6b46b2c0><li data-v-6b46b2c0>✔：该账号可调用此接口</li><li data-v-6b46b2c0>仅认证：表示仅允许企业主体已认证账号调用，未认证或不支持认证的账号无法调用</li><li data-v-6b46b2c0>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
+          </a> <!----></div> <!----></li></ul></div> <div><div><a href="">中文</a></div> <div><div><!----></div> <div><ul><li><img src="https://res.wx.qq.com/t/components/icons/base/translate_regular.svg"></li></ul></div></div> <div><div style="display:none;"></div> <div><!----> <div><div>中文</div><div>EN</div></div> <div><div>取消</div></div></div></div></div> <a href=""></a> <div style="margin-top:144px;"><div style="min-height:0px;"><div><div><li><a href="" target="_self">服务端 API</a></li></div> </div> <div><main><div style="min-height:0px;"> <div id="docContent"><div></div> <div><h1 id="行驶证识别"><a href="#行驶证识别">#</a> 行驶证识别</h1> <p><a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_tools" target="_blank"><i></i> <span>调试诊断</span></a></p> <blockquote><p>接口应在服务器端调用，不可在前端（小程序、网页、APP等）直接调用，具体可参考<a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/guide.html" target="_blank">接口调用指南</a></p></blockquote> <p>接口英文名：drivingocr</p> <p>提供机动车行驶证信息OCR识别</p> <p><span id="apicalltype"></span></p> <h2 id="_1-调用方式"><a href="#_1-调用方式">#</a> 1. 调用方式</h2> <h3 id="HTTPS-调用"><a href="#HTTPS-调用">#</a> HTTPS 调用</h3> <div><pre><code>POST https://api.weixin.qq.com/cv/ocr/driving?access_token<span>=</span>ACCESS_TOCKEN<span>&amp;</span><span>img_url</span><span>=</span>ENCODE_URL
+</code></pre></div><h3 id="云调用"><a href="#云调用">#</a> 云调用</h3> <ul><li><p>调用方法：ocr.drivingLicense</p></li> <li><p>出入参和 HTTPS 调用相同，调用方式可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/cloudCall.html" target="_blank" rel="noopener noreferrer">云调用<span></span></a> 说明文档</p></li></ul> <h3 id="第三方调用"><a href="#第三方调用">#</a> 第三方调用</h3> <ul><li><p>本接口支持第三方平台代商家调用。</p></li> <li><p>该接口所属的权限集 id 为：117</p></li> <li><p>服务商获得其中之一权限集授权后，可通过使用 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/dev/AuthorizerAccessToken.html" target="_blank" rel="noopener noreferrer">authorizer_access_token<span></span></a> 代商家进行调用，具体可查看 <a href="https://developers.weixin.qq.com/doc/oplatform/Third-party_Platforms/2.0/api/Before_Develop/call_interface.html" target="_blank" rel="noopener noreferrer">第三方调用<span></span></a> 说明文档。</p></li></ul> <p><span id="apirequest"></span></p> <h2 id="_2-请求参数"><a href="#_2-请求参数">#</a> 2. 请求参数</h2> <h3 id="查询参数-Query-String-parameters"><a href="#查询参数-Query-String-parameters">#</a> 查询参数 <code>Query String parameters</code></h3> <table><tr><th>参数名</th><th>类型</th><th>必填</th><th>示例</th><th>说明</th></tr> <tr><td>access_token</td><td>string</td><td>是</td><td>ACCESS_TOCKEN</td><td>接口调用凭证，可使用 <a href="../../base/api_getaccesstoken" target="_blank">access_token</a>、<a href="https://developers.weixin.qq.com/doc/oplatform/openApi/ticket-token/api_getauthorizeraccesstoken" target="_blank">authorizer_access_token</a></td></tr> <tr><td>img_url</td><td>string</td><td>否</td><td>ENCODE_URL</td><td>要检测的图片 url，传这个则不用传 img 参数。</td></tr></table> <h3 id="请求体-Request-Payload"><a href="#请求体-Request-Payload">#</a> 请求体 <code>Request Payload</code></h3> <table><tr><th>参数名</th><th>类型</th><th>必填</th><th>说明</th></tr> <tr><td>img</td><td>formdata</td><td>是</td><td>form-data 中媒体文件标识，有filename、filelength、content-type等信息，传这个则不用传 img_url。</td></tr></table> <p><span id="apiresponse"></span></p> <h2 id="_3-返回参数"><a href="#_3-返回参数">#</a> 3. 返回参数</h2> <h3 id="返回体-Response-Payload"><a href="#返回体-Response-Payload">#</a> 返回体 <code>Response Payload</code></h3> <table><tr><th>参数名</th><th>类型</th><th>说明</th></tr> <tr><td>errcode</td><td>number</td><td>错误码</td></tr> <tr><td>errmsg</td><td>string</td><td>错误信息</td></tr> <tr><td>plate_num</td><td>string</td><td>车牌号码</td></tr> <tr><td>vehicle_type</td><td>string</td><td>车辆类型</td></tr> <tr><td>owner</td><td>string</td><td>所有人</td></tr> <tr><td>addr</td><td>string</td><td>住址</td></tr> <tr><td>use_character</td><td>string</td><td>使用性质</td></tr> <tr><td>model</td><td>string</td><td>品牌型号</td></tr> <tr><td>vin</td><td>string</td><td>车辆识别代号</td></tr> <tr><td>engine_num</td><td>string</td><td>发动机号码</td></tr> <tr><td>register_date</td><td>string</td><td>注册日期</td></tr> <tr><td>issue_date</td><td>string</td><td>发证日期</td></tr> <tr><td>plate_num_b</td><td>string</td><td>车牌号码</td></tr> <tr><td>record</td><td>string</td><td>号牌</td></tr> <tr><td>passengers_num</td><td>string</td><td>核定载人数</td></tr> <tr><td>total_quality</td><td>string</td><td>总质量</td></tr> <tr><td>prepare_quality</td><td>string</td><td>整备质量</td></tr></table> <p><span id="apinotes"></span></p> <h2 id="_4-注意事项"><a href="#_4-注意事项">#</a> 4. 注意事项</h2> <ul><li>支持已认证的订阅号、服务号、企业号、小程序可直接调用，次数限制为100次/天。如有更高额度调用需求，可前往<a href="https://fuwu.weixin.qq.com/service/detail/000ce4cec24ca026d37900ed551415" target="_blank">服务平台</a>进行购买。</li> <li>使用 Tips 此接口为后台接口，可基于自有业务承载情况，搭配小程序的拍照、相册选照等一起使用，即可完成照片的采集、上传、识别、信息返回等流程，用于需要基于身份证、银行卡等实体卡或证，采集照片或文字信息等的业务场景。</li> <li>图片说明 文件大小限制：小于2M</li> <li>图片支持使用img参数实时上传，也支持使用img_url参数传送图片地址，由微信后台下载图片进行识别。type 有两种类型</li></ul> <p><span id="apiexample"></span></p> <h2 id="_5-代码示例"><a href="#_5-代码示例">#</a> 5. 代码示例</h2> <h3 id="_5-1-上传文件请求"><a href="#_5-1-上传文件请求">#</a> 5.1 上传文件请求</h3> <p>请求示例</p> <div><pre><code><span>curl</span> <span>-F</span> <span>'img=@test.jpg'</span> <span>&quot;https://api.weixin.qq.com/cv/ocr/driving?access_token=ACCESS_TOCKEN&quot;</span>
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span>
+    <span>&quot;errcode&quot;</span><span>:</span> <span>0</span><span>,</span>
+    <span>&quot;errmsg&quot;</span><span>:</span> <span>&quot;ok&quot;</span><span>,</span>
+    <span>&quot;plate_num&quot;</span><span>:</span> <span>&quot;粤xxxxx&quot;</span><span>,</span> <span>//车牌号码</span>
+    <span>&quot;vehicle_type&quot;</span><span>:</span> <span>&quot;小型普通客车&quot;</span><span>,</span> <span>//车辆类型</span>
+    <span>&quot;owner&quot;</span><span>:</span> <span>&quot;东莞市xxxxx机械厂&quot;</span><span>,</span> <span>//所有人</span>
+    <span>&quot;addr&quot;</span><span>:</span> <span>&quot;广东省东莞市xxxxx号&quot;</span><span>,</span> <span>//住址</span>
+    <span>&quot;use_character&quot;</span><span>:</span> <span>&quot;非营运&quot;</span><span>,</span> <span>//使用性质</span>
+    <span>&quot;model&quot;</span><span>:</span> <span>&quot;江淮牌HFCxxxxxxx&quot;</span><span>,</span> <span>//品牌型号</span>
+    <span>&quot;vin&quot;</span><span>:</span> <span>&quot;LJ166xxxxxxxx51&quot;</span><span>,</span> <span>//车辆识别代号</span>
+    <span>&quot;engine_num&quot;</span><span>:</span> <span>&quot;J3xxxxx3&quot;</span><span>,</span> <span>//发动机号码</span>
+    <span>&quot;register_date&quot;</span><span>:</span> <span>&quot;2018-07-06&quot;</span><span>,</span> <span>//注册日期</span>
+    <span>&quot;issue_date&quot;</span><span>:</span> <span>&quot;2018-07-01&quot;</span><span>,</span> <span>//发证日期</span>
+    <span>&quot;plate_num_b&quot;</span><span>:</span> <span>&quot;粤xxxxx&quot;</span><span>,</span> <span>//车牌号码</span>
+    <span>&quot;record&quot;</span><span>:</span> <span>&quot;441xxxxxx3&quot;</span><span>,</span> <span>//号牌</span>
+    <span>&quot;passengers_num&quot;</span><span>:</span> <span>&quot;7人&quot;</span><span>,</span> <span>//核定载人数</span>
+    <span>&quot;total_quality&quot;</span><span>:</span> <span>&quot;2700kg&quot;</span><span>,</span> <span>//总质量</span>
+    <span>&quot;prepare_quality&quot;</span><span>:</span> <span>&quot;1995kg&quot;</span> <span>//整备质量,</span>
+    <span>&quot;overall_size&quot;</span><span>:</span> <span>&quot;4582x1795x1458mm&quot;</span> <span>//外廓尺寸,</span>
+    <span>&quot;card_position_front&quot;</span><span>:</span> <span>{</span><span>//卡片正面位置（检测到卡片正面才会返回）</span>
+        <span>&quot;pos&quot;</span><span>:</span> <span>{</span>
+            <span>&quot;left_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>119</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2925</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1435</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2887</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1435</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3793</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;left_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>119</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span>
+        <span>}</span>
+    <span>}</span><span>,</span> 
+    <span>&quot;card_position_back&quot;</span><span>:</span> <span>{</span><span>//卡片反面位置（检测到卡片反面才会返回）</span>
+        <span>&quot;pos&quot;</span><span>:</span> <span>{</span>
+            <span>&quot;left_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1523</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2849</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>2898</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2887</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>2927</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;left_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1523</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span>
+        <span>}</span>
+    <span>}</span><span>,</span> 
+    <span>&quot;img_size&quot;</span><span>:</span> <span>{</span><span>//图片大小</span>
+        <span>&quot;w&quot;</span><span>:</span> <span>3120</span><span>,</span> 
+        <span>&quot;h&quot;</span><span>:</span> <span>4208</span>
+    <span>}</span>
+<span>}</span>
+</code></pre></div><h3 id="_5-2-上传链接请求"><a href="#_5-2-上传链接请求">#</a> 5.2 上传链接请求</h3> <p>请求示例</p> <div><pre><code><span>curl</span> https://api.weixin.qq.com/cv/ocr/driving?img_url<span>=</span>ENCODE_URL<span>&amp;</span><span>access_token</span><span>=</span>ACCESS_TOCKEN
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span>
+    <span>&quot;errcode&quot;</span><span>:</span> <span>0</span><span>,</span>
+    <span>&quot;errmsg&quot;</span><span>:</span> <span>&quot;ok&quot;</span><span>,</span>
+    <span>&quot;plate_num&quot;</span><span>:</span> <span>&quot;粤xxxxx&quot;</span><span>,</span> <span>//车牌号码</span>
+    <span>&quot;vehicle_type&quot;</span><span>:</span> <span>&quot;小型普通客车&quot;</span><span>,</span> <span>//车辆类型</span>
+    <span>&quot;owner&quot;</span><span>:</span> <span>&quot;东莞市xxxxx机械厂&quot;</span><span>,</span> <span>//所有人</span>
+    <span>&quot;addr&quot;</span><span>:</span> <span>&quot;广东省东莞市xxxxx号&quot;</span><span>,</span> <span>//住址</span>
+    <span>&quot;use_character&quot;</span><span>:</span> <span>&quot;非营运&quot;</span><span>,</span> <span>//使用性质</span>
+    <span>&quot;model&quot;</span><span>:</span> <span>&quot;江淮牌HFCxxxxxxx&quot;</span><span>,</span> <span>//品牌型号</span>
+    <span>&quot;vin&quot;</span><span>:</span> <span>&quot;LJ166xxxxxxxx51&quot;</span><span>,</span> <span>//车辆识别代号</span>
+    <span>&quot;engine_num&quot;</span><span>:</span> <span>&quot;J3xxxxx3&quot;</span><span>,</span> <span>//发动机号码</span>
+    <span>&quot;register_date&quot;</span><span>:</span> <span>&quot;2018-07-06&quot;</span><span>,</span> <span>//注册日期</span>
+    <span>&quot;issue_date&quot;</span><span>:</span> <span>&quot;2018-07-01&quot;</span><span>,</span> <span>//发证日期</span>
+    <span>&quot;plate_num_b&quot;</span><span>:</span> <span>&quot;粤xxxxx&quot;</span><span>,</span> <span>//车牌号码</span>
+    <span>&quot;record&quot;</span><span>:</span> <span>&quot;441xxxxxx3&quot;</span><span>,</span> <span>//号牌</span>
+    <span>&quot;passengers_num&quot;</span><span>:</span> <span>&quot;7人&quot;</span><span>,</span> <span>//核定载人数</span>
+    <span>&quot;total_quality&quot;</span><span>:</span> <span>&quot;2700kg&quot;</span><span>,</span> <span>//总质量</span>
+    <span>&quot;prepare_quality&quot;</span><span>:</span> <span>&quot;1995kg&quot;</span> <span>//整备质量,</span>
+    <span>&quot;overall_size&quot;</span><span>:</span> <span>&quot;4582x1795x1458mm&quot;</span> <span>//外廓尺寸,</span>
+    <span>&quot;card_position_front&quot;</span><span>:</span> <span>{</span><span>//卡片正面位置（检测到卡片正面才会返回）</span>
+        <span>&quot;pos&quot;</span><span>:</span> <span>{</span>
+            <span>&quot;left_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>119</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2925</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1435</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2887</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1435</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3793</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;left_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>119</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span>
+        <span>}</span>
+    <span>}</span><span>,</span> 
+    <span>&quot;card_position_back&quot;</span><span>:</span> <span>{</span><span>//卡片反面位置（检测到卡片反面才会返回）</span>
+        <span>&quot;pos&quot;</span><span>:</span> <span>{</span>
+            <span>&quot;left_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1523</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2849</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_top&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>2898</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>2887</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;right_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>2927</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span><span>,</span> 
+            <span>&quot;left_bottom&quot;</span><span>:</span> <span>{</span>
+                <span>&quot;x&quot;</span><span>:</span> <span>1523</span><span>,</span> 
+                <span>&quot;y&quot;</span><span>:</span> <span>3831</span>
+            <span>}</span>
+        <span>}</span>
+    <span>}</span><span>,</span> 
+    <span>&quot;img_size&quot;</span><span>:</span> <span>{</span><span>//图片大小</span>
+        <span>&quot;w&quot;</span><span>:</span> <span>3120</span><span>,</span> 
+        <span>&quot;h&quot;</span><span>:</span> <span>4208</span>
+    <span>}</span>
+<span>}</span>
+</code></pre></div><h3 id="_5-3-云函数调用示例"><a href="#_5-3-云函数调用示例">#</a> 5.3 云函数调用示例</h3> <p>请求示例</p> <div><pre><code><span>const</span> cloud <span>=</span> <span>require</span><span>(</span><span>'wx-server-sdk'</span><span>)</span>
+cloud<span>.</span><span>init</span><span>(</span><span>{</span>
+  <span>env</span><span>:</span> cloud<span>.</span><span>DYNAMIC_CURRENT_ENV</span><span>,</span>
+<span>}</span><span>)</span>
+exports<span>.</span><span>main</span> <span>=</span> <span>async</span> <span>(</span><span>event<span>,</span> context</span><span>)</span> <span>=&gt;</span> <span>{</span>
+  <span>try</span> <span>{</span>
+    <span>const</span> result <span>=</span> <span>await</span> cloud<span>.</span>openapi<span>.</span>ocr<span>.</span><span>vehicleLicense</span><span>(</span><span>{</span>
+        <span>&quot;type&quot;</span><span>:</span> <span>'photo'</span><span>,</span>
+        <span>&quot;imgUrl&quot;</span><span>:</span> <span>'ENCODE_URL'</span>
+      <span>}</span><span>)</span>
+    <span>return</span> result
+  <span>}</span> <span>catch</span> <span>(</span>err<span>)</span> <span>{</span>
+    <span>return</span> err
+  <span>}</span>
+<span>}</span>
+</code></pre></div><p>返回示例</p> <div><pre><code><span>{</span>
+  <span>&quot;vehicleType&quot;</span><span>:</span> <span>&quot;小型普通客⻋&quot;</span><span>,</span>
+  <span>&quot;owner&quot;</span><span>:</span> <span>&quot;东莞市xxxxx机械厂&quot;</span><span>,</span>
+  <span>&quot;addr&quot;</span><span>:</span> <span>&quot;广东省东莞市xxxxx号&quot;</span><span>,</span>
+  <span>&quot;useCharacter&quot;</span><span>:</span> <span>&quot;非营运&quot;</span><span>,</span>
+  <span>&quot;model&quot;</span><span>:</span> <span>&quot;江淮牌HFCxxxxxxx&quot;</span><span>,</span>
+  <span>&quot;vin&quot;</span><span>:</span> <span>&quot;LJ166xxxxxxxx51&quot;</span><span>,</span>
+  <span>&quot;engineNum&quot;</span><span>:</span> <span>&quot;J3xxxxx3&quot;</span><span>,</span>
+  <span>&quot;registerDate&quot;</span><span>:</span> <span>&quot;2018-07-06&quot;</span><span>,</span>
+  <span>&quot;issueDate&quot;</span><span>:</span> <span>&quot;2018-07-01&quot;</span><span>,</span>
+  <span>&quot;plateNumB&quot;</span><span>:</span> <span>&quot;粤xxxxx&quot;</span><span>,</span>
+  <span>&quot;record&quot;</span><span>:</span> <span>&quot;441xxxxxx3&quot;</span><span>,</span>
+  <span>&quot;passengersNum&quot;</span><span>:</span> <span>&quot;7人&quot;</span><span>,</span>
+  <span>&quot;totalQuality&quot;</span><span>:</span> <span>&quot;2700kg&quot;</span><span>,</span>
+  <span>&quot;prepareQuality&quot;</span><span>:</span> <span>&quot;1995kg&quot;</span>
+<span>}</span>
+</code></pre></div><p><span id="apierrcode"></span></p> <h2 id="_6-错误码"><a href="#_6-错误码">#</a> 6. 错误码</h2> <p>以下是本接口的错误码列表，其他错误码可参考 <a href="https://developers.weixin.qq.com/doc/oplatform/developers/errCode/errCode.html" target="_blank" rel="noopener noreferrer">通用错误码<span></span></a>；调用接口遇到报错，可使用官方提供的 <a href="https://developers.weixin.qq.com/console/devtools/debug?utm_source=api_errcode" target="_blank" rel="noopener noreferrer">API 诊断工具<span></span></a> 辅助定位和分析问题。</p> <table><tr><th>错误码</th><th>错误描述</th><th>解决方案</th></tr> <tr><td>-1</td><td>system error</td><td>系统繁忙，此时请开发者稍候再试</td></tr> <tr><td>40001</td><td>invalid credential  access_token isinvalid or not latest</td><td>获取 access_token 时 AppSecret 错误，或者 access_token 无效。请开发者认真比对 AppSecret 的正确性，或查看是否正在为恰当的公众号调用接口</td></tr> <tr><td>101000</td><td>invalid image url</td><td></td></tr> <tr><td>101003</td><td>not enough market quota</td><td></td></tr></table> <p><span id="apiauthtips"></span></p> <h2 id="_7-适用范围"><a href="#_7-适用范围">#</a> 7. 适用范围</h2> <div style="margin: 20px 0 10px;">本接口在不同账号类型下的可调用情况：</div> <div><table><thead><tr><th>小程序</th><th>公众号</th><th>服务号</th></tr></thead> <tbody><tr><td>✔</td> <td>仅认证</td> <td>仅认证</td></tr></tbody></table></div> <div><ul style="list-style-type: disc; padding-left: 20px;"><li>✔：该账号可调用此接口</li><li>仅认证：表示仅允许企业主体已认证账号调用，未认证或不支持认证的账号无法调用</li><li>其他未明确声明的账号类型，如无特殊说明，均不可调用此接口；</li></ul></div></div> <div style="display:none;"><span>The translations are provided by WeChat Translation and are for reference only. In case of any inconsistency and discrepancy between the Chinese version and the English version, the Chinese version shall prevail.Incorrect translation. <a href="">Tap to report.</a></span></div></div> <!----> <div><!----> <!----></div> <footer><!----></footer>  <footer><ul><li><a href="http://www.tencent.com/zh-cn/index.shtml" target="_blank">关于腾讯</a></li> <li><a href="https://mp.weixin.qq.com/debug/wxadoc/introduction/index.html?t=1484641676" target="_blank">文档中心</a></li> <li><a href="https://kf.qq.com/faq/17030722muuu170307MFBny2.html" target="_blank">辟谣中心</a></li> <li><a href="http://kf.qq.com/faq/120911VrYVrA1509086vyumm.html" target="_blank">客服中心</a></li></ul> <p>Copyright © 2012-<span>2025</span> Tencent. All Rights Reserved.</p></footer></div></main></div> <!----></div></div> <div id="popoverWrapId"><ul><li><button>复制</button></li> <li><button>问题反馈</button></li></ul></div> <div><a href=""><div><span></span> <span>反馈</span></div></a> <a href="" style="display:none;"><div><span></span></div></a></div></div></div></div>
     
   </body>
 </html>
