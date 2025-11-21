@@ -1,0 +1,513 @@
+<aside class="sidebar" style="top: 144px;"> <div class="TreeNavigation"><div class="NavigationLevel NavigationLevel--level-0"><ul><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_getaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Basic Interface
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_getaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain API call credentials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_getstableaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain stable version API call credentials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_callbackcheck.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Network communication testing
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_getapidomainip.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get WeChat API server IP
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/base/api_getcallbackip.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get WeChat push server IP
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_clearquota.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      OpenAPI Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_clearquota.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Reset API call count
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_getapiquota.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query API call quota
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_getridinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query RID information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_clearquotabyappsecret.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Reset API call count using AppSecret
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/apimanage/api_clearapiquota.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Reset the number of calls to a specified API
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_createcustommenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Custom menu
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_createcustommenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create a custom menu
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_getcurrentselfmenuinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query custom menu information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_getmenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get custom menu configuration
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_deletemenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Remove custom menu
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_addconditionalmenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create a personalized menu
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_deleteconditionalmenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Remove personalized menu
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/custommenu/api_trymatchmenu.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Test personalized menu matching results
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_uploadimage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Basic messages and subscription notifications
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_uploadimage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Mass messaging
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_uploadimage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload text and image messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_deletemassmsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete mass messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_getspeed.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get mass sending speed
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_massmsgget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Check the status of mass messages sent
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_masssend.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      According to OpenID mass messaging
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_preview.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Preview message
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_sendall.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Send messages based on tags
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_setspeed.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Set the group message speed
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/message/api_uploadnewsmsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload image and text message materials
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_sendtemplatemessage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Template message
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_sendtemplatemessage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Send template message
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_addtemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Select template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_queryblocktmplmsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query intercepted template messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_deletetemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_getalltemplates.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the list of selected templates
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_getindustry.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get industry information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/template/api_setindustry.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Set the industry
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_delwxanewtemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Subscription notifications
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_delwxanewtemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_getcategory.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get Category
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_getpubnewtemplatekeywords.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Extract keywords from template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_getpubnewtemplatetitles.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get common templates under the category
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_getwxapubnewtemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the list of existing templates
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_addwxanewtemplate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Select template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/notify/api_sendnewsubscribemsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Send subscription notifications
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/subscribe/api_templatesubscribe.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      One-time subscription messages
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/subscribe/api_templatesubscribe.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Send one-time subscription message
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/notify/autoreplies/api_getcurrentautoreplyinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Automatic reply
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/notify/autoreplies/api_getcurrentautoreplyinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get Auto-Reply Rules
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_uploadkfheadimg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Customer service message
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_uploadkfheadimg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Customer service management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_uploadkfheadimg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Set customer service profile picture
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_delkfaccount.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete customer service account
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_invitekfworker.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Invite to bind customer service account
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_getkflist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get all customer service accounts
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_addkfaccount.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Add customer service account
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_getonlinekflist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the list of online customer service representatives
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/servicermanage/api_updatekfaccount.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Modify customer service account
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_getkfsessionlist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Session control
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_getkfsessionlist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get customer service conversation list
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_closesession.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Close session
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_createkfsession.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create a session
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_getkfsession.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get client session state
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/messctrl/api_getwaitcase.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get list of unconnected sessions
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/customer/message/api_getmsglist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Customer service message
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/message/api_getmsglist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get chat history
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/message/api_typing.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Customer service input status
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/customer/message/api_sendcustommessage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Send customer service message
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_getmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Material Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_getmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Permanent materials
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_getmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get permanent materials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_getmaterialcount.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the total number of permanent materials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_batchgetmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get permanent resource list
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_uploadimage.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload text and image messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_addmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload permanent materials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/permanent/api_delmaterial.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete permanent materials
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/material/temporary/api_getmedia.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Temporary materials
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/temporary/api_getmedia.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain temporary materials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/temporary/api_uploadtempmedia.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Add temporary materials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/material/temporary/api_gethdvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain high-definition audio materials
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_switch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Draft management and product cards
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_switch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Draft Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_switch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Draft box switch settings
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_update.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update draft
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_batchget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get Draft List
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_add.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      New draft
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_count.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Total number of drafts obtained
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_draft_delete.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete draft
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/draftmanage/api_getdraft.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get draft details
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/shop/api_ecsgetproductcardinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Product Card
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/draftbox/shop/api_ecsgetproductcardinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the DOM structure of the product card
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_openarticlecomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Message Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_openarticlecomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Open comments on articles that have already been sent to multiple groups
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_listcomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      View comment data for a specified article
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_closecomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Close comments on already sent articles.
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_electcomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Featured Comment Tags
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_unelectcomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Comments can be unfeatured
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_delcomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete comment
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_replycomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Reply to comments
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/leaving/api_delreplycomment.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete reply
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublish_batchget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Release capability
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublish_batchget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Retrieve the list of published messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublishdelete.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete published articles
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublish_get.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Release status query
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublishgetarticle.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get published image and text information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/public/api_freepublish_submit.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Publish draft
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_gettagfans.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      User Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_gettagfans.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Tag Management
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_gettagfans.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the list of fans under the tag
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_gettags.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get Tags
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_createtag.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create tags
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_updatetag.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Edit tags
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_deletetag.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete tag
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_batchuntagging.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch untag users
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_batchtagging.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch tagging of users
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/tag/api_gettagidlist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the user's tag list
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_batchunblacklist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      User Information
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_batchunblacklist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Cancel blacklisting users
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_getblacklist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the blacklist of WeChat official accounts
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem NavigationItem--active"><!----> <a href="/doc/service/api/usermanage/userinfo/api_userinfo.html" aria-current="page" class="NavigationItem__router-link router-link-exact-active router-link-active"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get basic user information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_batchuserinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch Retrieve User Basic Information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_getfans.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get list of followed users
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_batchblacklist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Block users
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/usermanage/userinfo/api_updateremark.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Set user nickname
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumpget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Service account QR code
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumpget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Scan the QR code to open the mini-program
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumpget.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the set QR code rules
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumpadd.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Add or modify QR code rules
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumppublish.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Publish the pre-set QR code rules
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodejump/api_qrcodejumpdelete.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete the set QR code rules
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodes/api_createqrcode.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      QR code with parameters
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/qrcodes/api_createqrcode.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Generate a QR code with parameters
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/shorten/api_genshortkey.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Long messages and short links
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/shorten/api_genshortkey.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Long information to short link
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/qrcode/shorten/api_fetchshorten.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Short link to long link information
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/user/api_getusersummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Data statistics
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/user/api_getusersummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      User data
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/user/api_getusersummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get user increase/decrease data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/user/api_getusercumulate.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get cumulative user data
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getarticlesummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Image and text data
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getarticlesummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get daily data for mass text and image messaging
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getuserreadhour.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get text and image reading time-sharing data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getusersharehour.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get image and text forwarding time-sharing data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getuserread.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain summary data on text and image reading
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getarticletotal.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get total data of mass text and image messages
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/news/api_getusershare.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the overview data of image and text forwarding
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Message Data
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get message sending overview data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsgmonth.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get monthly message sending data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsgdistweek.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get message sending distribution weekly data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsgdistmonth.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get monthly data on message sending distribution
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsghour.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get message sending time-sharing data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsgweek.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get message sending weekly data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/mess/api_getupstreammsgdist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get message sending distribution data
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/api/api_getinterfacesummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Interface data
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/api/api_getinterfacesummary.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get passive response summary data
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/wedata/api/api_getinterfacesummaryhour.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain passive response distribution data
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Web development
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Website authorization
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsaccesstoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Exchange for user authorization credentials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsauth.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Verify user authorization credentials
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsuserinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain authorized user information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/access/api_snsrefreshtoken.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Refresh user authorization credentials
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/jssdk/api_getticket.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      JS-SDK
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/webdev/jssdk/api_getticket.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get SDK Temporary Ticket
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ai/api_translatecontent.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Smart Interface
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ai/api_translatecontent.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      AI Open Interface
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ai/api_translatecontent.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat translation
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ai/api_addvoicetorecofortext.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload audio file
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ai/api_queryrecoresultfortext.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain speech recognition results
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_menuocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      ORC recognition
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_menuocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Menu recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_commocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      General Printed Text Recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_drivingocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Vehicle registration certificate recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_bankcardocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Bank card recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_bizlicenseocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Business License Recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_drivinglicenseocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Driver's license recognition
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/ocr/api_idcardocr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      ID card recognition
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/image/api_imgaicrop.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Image processing
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/image/api_imgaicrop.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Intelligent image cropping
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/openpoc/image/api_imgqrcode.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      QR code/barcode recognition
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_getwxastorecatelist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat stores
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_getwxastorecatelist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Store Mini Program
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_getwxastorecatelist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Retrieve store mini-program categories
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_applywxastore.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create a store mini-program
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_getwxastoreauditinfo.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get the store mini-program review results
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_modifywxastore.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Modify store mini-program information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_getdistrictlist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain information about provinces, cities and districts
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_poilistsearch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Search store map information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_addentityshop.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      New stores
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_newgetpoi.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get store details
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_newgetpoilist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get store list
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_newdelpoi.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Delete store
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_newupdatepoi.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update store information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/stores/miniapp/api_createnewpoid.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create stores on the map
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizsetattr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat Invoice
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizsetattr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Merchant Invoicing Interface
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizsetattr.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query and set authorization page and merchant information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizgetauthdata.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query authorization information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_getticket.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get SDK Temporary Ticket
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizgetauthurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get authorization page link
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/auth/api_invoicebizrejectinsert.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Refuse to issue invoice
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_setinvoiceurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Invoicing platform
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_setinvoiceurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain the invoicing platform identification code
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_invoiceplatformgetpdf.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Search for uploaded PDF files
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_invoicekpupdatainvoicestatus.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update invoice/coupon status
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_invoiceplatformsetpdf.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload invoice PDF
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_invoiceplatformcreatecard.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create Invoice/Coupon Template
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/platform/api_insertinvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Insert electronic invoices/coupons into the user's wallet.
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimburser/api_invoicebxgetinvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Invoice reimbursement
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimburser/api_invoicebxgetinvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query reimbursement invoice information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimburser/api_invoicebxupdatainvoicestatus.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update the status of expense reimbursement invoices
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimburser/api_invoicereimburseupdatestatusbatch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch update the status of expense reimbursement invoices
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimburser/api_invoicereimbursegetinvoicebatch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch retrieval of expense invoice information
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/name/api_invoicebizgetusertitleurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Invoice issuance via express
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/name/api_invoicebizgetusertitleurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Enter header into user's WeChat
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/name/api_invoicebizgetselecttitleurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get your merchant's exclusive header link
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/name/api_invoicescantitle.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Analyze the scanned header QR code
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimbursement/api_invoicebxgetinvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Self-service printing of electronic invoices
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimbursement/api_invoicebxgetinvoice.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query reimbursement invoice information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimbursement/api_invoicebxupdatainvoicestatus.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update the status of expense reimbursement invoices
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimbursement/api_invoicereimburseupdatestatusbatch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch update the status of expense reimbursement invoices
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/reimbursement/api_invoicereimbursegetinvoicebatch.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Batch retrieval of expense invoice information
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-2"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoicebizgetauthdata.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Non-tax invoices
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoicebizgetauthdata.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query authorization information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_getticket.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get SDK Temporary Ticket
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoicebizrejectinsert.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Refuse to issue invoice
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_setinvoiceurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Obtain the invoicing platform identification code
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoiceplatformgetpdf.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Search for uploaded PDF files
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoicekpupdatainvoicestatus.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Update invoice/coupon status
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_notaxinvoicegetauthurl.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get authorization page link
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_notaxinvoicecreatecard.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Create a template for electronic fiscal invoices
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_notaxinvoiceinsert.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Insert ticket into user card wallet
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/invoice/FiscalReceipt/api_invoiceplatformsetpdf.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Upload invoice PDF
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxqueryfee.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat non-tax payment
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxqueryfee.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Inquire about accounts receivable information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxunifiedorder.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Payment and order placement
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxdownloadbill.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Download payment statement
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxnotifyinconsistentorder.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Inconsistent orders
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxmocknotification.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Simulated payment result notification
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxmockqueryfee.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Simulated query of accounts receivable information
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxmicropay.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Submit card payment
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxgetorderlist.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get payment order list
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxrefund.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Refund of payment orders
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/nontaxpay/api_nontaxgetorder.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Get payment order details
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_applycodequery.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat's "One Item, One Code" system
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_applycodequery.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Query QR code application form interface
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_applycodedownload.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Download QR code package interface
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_codeactive.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Activate QR code interface
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_codeactivequery.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      QR code activation status query interface
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_tickettocode.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      CODE_TICKET changed to CODE interface
+    </font></font><!----></a> <!----> <!----></span></li><li><span class="NavigationItem"><!----> <a href="/doc/service/api/onecode/api_intp_marketcode_applycode.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Apply for QR code interface
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li><li><div class="NavigationLevel NavigationLevel--level-1"><div class="NavigationLevel__parent"><span class="NavigationToggle"><span class="NavigationToggle__icon"></span></span> <span class="NavigationItem"><!----> <a href="/doc/service/api/medicalassistant/api_cityservice_sendchannelmsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      WeChat Medical Assistant
+    </font></font><!----></a> <!----> <!----></span></div> <ul class="NavigationLevel__children"><li><span class="NavigationItem"><!----> <a href="/doc/service/api/medicalassistant/api_cityservice_sendchannelmsg.html" class="NavigationItem__router-link"><font dir="auto" style="vertical-align: inherit;"><font dir="auto" style="vertical-align: inherit;">
+      Message push interface
+    </font></font><!----></a> <!----> <!----></span></li></ul></div></li></ul></div></div> </aside>
